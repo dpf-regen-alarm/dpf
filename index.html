@@ -11,6 +11,8 @@
 <meta property="og:description" content="Glasom javi kad regeneracija DPF-a počinje i kad je gotova. Za VW, Škoda, Audi i Seat dizel. Samo Android, testna verzija.">
 <meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/podijeli.jpg">
 <meta property="og:url" content="https://dpf-regen-alarm.github.io/dpf/">
+<link rel="alternate" hreflang="hr" href="https://dpf-regen-alarm.github.io/dpf/">
+<link rel="alternate" hreflang="en" href="https://dpf-regen-alarm.github.io/dpf/en/">
 <link rel="icon" href="ikona.png">
 <style>
 :root{--bg:#0b1620;--card:#10212e;--top:#0f2a3d;--line:#2a4152;--ink:#f4f8fb;--soft:#a5b6c3;--cyan:#1fb0ea;--magenta:#ec1380;--yellow:#ffd21f;--green:#3dbd7d}
@@ -22,6 +24,8 @@ header{background:var(--top)}
 header .wrap{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px}
 header img{width:40px;height:40px;border-radius:9px}
 header b{font-weight:400;font-size:21px}
+header a{margin-left:auto;color:var(--ink);font-size:16px;padding:10px 0 10px 14px}
+.small a{color:var(--cyan)}
 .rainbow{height:4px;background:linear-gradient(90deg,var(--cyan),#7a5bc7,var(--magenta),#f4703a,var(--yellow),var(--green))}
 .hero{display:grid;gap:36px;padding-top:44px;padding-bottom:52px}
 h1{font-weight:300;font-size:clamp(34px,7vw,56px);line-height:1.12;text-wrap:balance}
@@ -60,7 +64,7 @@ footer b{color:#5bc8f5}
 </style>
 </head>
 <body>
-<header><div class="wrap"><img src="ikona.png" alt="" width="40" height="40"><b>DPF Regen Alarm</b></div><div class="rainbow"></div></header>
+<header><div class="wrap"><img src="ikona.png" alt="" width="40" height="40"><b>DPF Regen Alarm</b><a href="en/" lang="en" hreflang="en">English</a></div><div class="rainbow"></div></header>
 <main class="wrap">
   <div class="hero">
     <div>
@@ -68,6 +72,7 @@ footer b{color:#5bc8f5}
       <p class="lead">Aplikacija radi u pozadini i glasom ti kaže da ne gasiš auto dok se filtar čisti. Za dizelaše VW grupe: VW, Škoda, Audi i Seat.</p>
       <a class="get" id="get" href="DPF-Regen-Alarm.apk" download>Preuzmi za Android</a>
       <p class="small" id="note">Testna verzija 1.8.2, 45 MB. Besplatna za vrijeme testiranja, bez prijave i bez reklama.</p>
+      <p class="small">Preuzimanjem i korištenjem aplikacije prihvaćaš <a href="#terms">uvjete korištenja</a>.</p>
     </div>
     <div class="phone"><img src="regeneracija.webp" width="780" height="1600" alt="Zaslon aplikacije dok regeneracija traje, s porukom da se ne gasi auto i preostalim minutama"></div>
   </div>
@@ -151,6 +156,16 @@ footer b{color:#5bc8f5}
       <p>Ostaju na mobitelu. Ako uključiš slanje zapisa, šalju se upisani naziv auta, naziv motora i oznaka njegovog računala, kilometraža, očitanja DPF-a, podaci o akumulatoru i greške motora. Broj šasije i lokacija se ne čitaju.</p>
       <p class="muted">Na Androidu 11 i starijima mobitel traži dozvolu za lokaciju, jer bez nje ne dopušta traženje Bluetooth uređaja.</p>
     </div>
+  </section>
+
+  <section id="terms">
+    <h2>Uvjeti korištenja</h2>
+    <ul>
+      <li><b>Na vlastitu odgovornost.</b> U mjeri u kojoj to zakon dopušta, autor ne odgovara za štetu na vozilu, njegovim računalima, OBD2 adapteru ili mobitelu nastalu korištenjem aplikacije.</li>
+      <li><b>Sigurnost u vožnji.</b> Dok voziš, ne diraj i ne gledaj mobitel. Aplikacija javlja glasom. Podatke gledaj kad je auto parkiran ili neka ih gleda suputnik.</li>
+      <li><b>Adapter.</b> Jeftini i kopirani OBD2 adapteri mogu izazvati smetnje u komunikaciji s autom. Koristi pouzdan adapter.</li>
+      <li><b>Žigovi.</b> Ovo je neovisan projekt i nije povezan s tvrtkom Volkswagen AG ni s markama VW, Audi, Škoda i Seat. Nazivi marki služe samo da se zna za koje je aute aplikacija.</li>
+    </ul>
   </section>
 </main>
 <footer><div class="wrap"><p>Nije službena aplikacija proizvođača vozila. Nazivi marki navedeni su samo da se zna za koje je aute namijenjena.</p><p style="margin-top:10px"><b>Created by Vedran</b></p></div></footer>

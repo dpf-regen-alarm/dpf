@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DPF Regen Alarm: tells you by voice when the DPF regenerates</title>
+<meta name="description" content="Android app for VW Group diesels. It runs in the background and tells you by voice when a DPF regeneration is coming up, when it starts and when it ends.">
+<meta name="theme-color" content="#0f2a3d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DPF Regen Alarm">
+<meta property="og:description" content="Tells you by voice when a DPF regeneration starts and when it is complete. For VW, Škoda, Audi and SEAT diesels. Android only, test version.">
+<meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/en/share.jpg">
+<meta property="og:url" content="https://dpf-regen-alarm.github.io/dpf/en/">
+<link rel="alternate" hreflang="hr" href="https://dpf-regen-alarm.github.io/dpf/">
+<link rel="alternate" hreflang="en" href="https://dpf-regen-alarm.github.io/dpf/en/">
+<link rel="icon" href="../ikona.png">
+<style>
+:root{--bg:#0b1620;--card:#10212e;--top:#0f2a3d;--line:#2a4152;--ink:#f4f8fb;--soft:#a5b6c3;--cyan:#1fb0ea;--magenta:#ec1380;--yellow:#ffd21f;--green:#3dbd7d}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--top)}
+header .wrap{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px}
+header img{width:40px;height:40px;border-radius:9px}
+header b{font-weight:400;font-size:21px}
+header a{margin-left:auto;color:var(--ink);font-size:16px;padding:10px 0 10px 14px}
+.small a{color:var(--cyan)}
+.rainbow{height:4px;background:linear-gradient(90deg,var(--cyan),#7a5bc7,var(--magenta),#f4703a,var(--yellow),var(--green))}
+.hero{display:grid;gap:36px;padding-top:44px;padding-bottom:52px}
+h1{font-weight:300;font-size:clamp(34px,7vw,56px);line-height:1.12;text-wrap:balance}
+.lead{color:var(--soft);font-size:19px;margin-top:18px;max-width:34em}
+.get{display:inline-block;margin-top:28px;background:var(--cyan);color:#04141d;font-weight:700;font-size:19px;padding:17px 28px;border-radius:4px;text-decoration:none}
+.get:hover{background:#56c6f2}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.small{color:var(--soft);font-size:15px;margin-top:12px}
+.phone{justify-self:center;width:min(290px,78vw);border:9px solid #05090d;border-radius:30px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.phone img,.shots img{display:block;width:100%;height:auto}
+section{border-top:1px solid var(--line);padding:44px 0}
+h2{font-weight:300;font-size:30px;line-height:1.2;margin-bottom:22px}
+.says{display:grid;gap:14px}
+.says p+p{margin-top:0}
+.says p{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);padding:18px;font-size:19px}
+.says span{display:block;color:var(--soft);font-size:15px;margin-bottom:4px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px;max-width:640px}
+.shots figure{display:grid;gap:12px;align-content:start}
+.shots img{border:1px solid var(--line);border-radius:14px}
+figcaption{color:var(--soft);font-size:16px}
+ul,ol{padding-left:1.25em;display:grid;gap:10px;max-width:44em}
+li::marker{color:var(--cyan)}
+.two{display:grid;gap:36px}
+h3{font-size:18px;margin-bottom:12px}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;max-width:760px}
+td,th{text-align:left;padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:600;font-size:15px}
+p+p,.table+p{margin-top:14px}
+section p{max-width:44em}
+.muted{color:var(--soft)}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding:26px 0 44px}
+footer b{color:#5bc8f5}
+@media(min-width:760px){.hero{grid-template-columns:1.25fr 1fr;align-items:center}.says{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="../ikona.png" alt="" width="40" height="40"><b>DPF Regen Alarm</b><a href="../" lang="hr" hreflang="hr">Hrvatski</a></div><div class="rainbow"></div></header>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>You will hear when the DPF regeneration starts</h1>
+      <p class="lead">The app runs in the background and tells you by voice to keep the engine on while the diesel particulate filter is being cleaned. For VW Group diesels: VW, Škoda, Audi and SEAT.</p>
+      <a class="get" id="get" href="../DPF-Regen-Alarm.apk" download>Download for Android</a>
+      <p class="small" id="note">Test version 1.8.2, 45 MB. Free during testing, no account and no ads.</p>
+      <p class="small">By downloading and using this app, you agree to the <a href="#terms">terms of use</a>.</p>
+    </div>
+    <div class="phone"><img src="regeneration.webp" width="780" height="1600" alt="App screen during a regeneration, telling you to keep the engine on and how many minutes are left"></div>
+  </div>
+
+  <section>
+    <h2>What it tells you while you drive</h2>
+    <div class="says">
+      <p style="--c:var(--yellow)"><span>Before it starts, 5 to 100 km ahead</span>“Regeneration is coming up, in about 10 kilometres.”</p>
+      <p style="--c:var(--magenta)"><span>When it starts</span>“Regeneration is running. Keep the engine on, about 15 minutes left.”</p>
+      <p style="--c:var(--green)"><span>At the end</span>“Regeneration is complete.”</p>
+    </div>
+    <p style="margin-top:20px" class="muted">You choose the adapter once and leave it plugged in. After that the app connects by itself when you start the car. Advance warnings begin once it has got to know your engine. The start and the end are announced from day one.</p>
+  </section>
+
+  <section>
+    <h2>Why regeneration matters</h2>
+    <p>The DPF collects soot from the exhaust. Once there is enough of it, the car injects a little extra fuel, heats the filter to about 600&nbsp;°C and burns the soot off. This usually takes 10 to 20 minutes, and the car does not tell you that it has started. That makes it easy to switch the engine off halfway through.</p>
+    <p>If it happens once, it is usually not a problem, because the car tries again later. If it keeps happening, for example on short city trips:</p>
+    <ul style="margin-top:14px">
+      <li><b>Soot builds up.</b> The engine may use more fuel and lose power, and in the end the DPF light comes on.</li>
+      <li><b>Fuel can end up in the oil.</b> Some of the extra fuel does not burn and thins the oil that protects the engine.</li>
+      <li><b>The filter can clog or get damaged.</b> Driving no longer helps then. It takes a garage, and sometimes a new filter.</li>
+    </ul>
+    <p style="margin-top:18px">When you hear that a regeneration has started, keep driving until it is complete if you can. There is no need to speed. If you do have to stop, do not park on dry grass or leaves, because the exhaust is very hot.</p>
+    <p class="small">General information from manufacturer manuals and technical sources. Always follow the instructions for your own car.</p>
+  </section>
+
+  <section>
+    <h2>What you see when you look</h2>
+    <div class="shots">
+      <figure><img loading="lazy" src="status.webp" width="780" height="1600" alt="Status screen: soot, distance to the next regeneration, last regeneration and ash"><figcaption>How much soot is in the filter and how far away the next regeneration is.</figcaption></figure>
+      <figure><img loading="lazy" src="health.webp" width="780" height="1600" alt="DPF health screen: rating, ash percentage and expected life"><figcaption>What condition the filter is in and roughly how long it may last.</figcaption></figure>
+    </div>
+    <p style="margin-top:22px" class="muted">There is also a regeneration history and the engine fault codes. The app speaks English, German, Polish, Croatian, Serbian and Slovenian.</p>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>What you need</h2>
+      <ul>
+        <li>A VW Group diesel with a DPF.</li>
+        <li>Android 8 or newer. There is no iPhone version yet.</li>
+        <li><b>An OBD2 adapter (ELM327) with Bluetooth LE</b>, also sold as BLE or Bluetooth 4.0. One example is the <b>Vgate iCar Pro BLE 4.0</b>. Classic Bluetooth and WiFi adapters do not work.</li>
+        <li class="muted">Tested with a <b>Vgate</b> adapter that shows up in the app as <b>IOS-Vlink</b>. The cheapest adapters may need several attempts to connect, so we do not recommend them.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Installation</h2>
+      <ol>
+        <li>Tap <a href="#get" style="color:var(--cyan)">Download for Android</a> and open the downloaded file.</li>
+        <li>If the phone asks, allow the browser to install apps.</li>
+        <li>The app is not on Google Play yet. If the phone offers a security scan, let it run. If it only says that it does not know the developer, tap <b>More details</b>, then <b>Install anyway</b>.</li>
+        <li>Plug the adapter into the OBD2 port, usually below the steering wheel, and start the car.</li>
+        <li>In the app, tap <b>Find adapter</b> and choose it. You do not need to pair it in the Bluetooth settings.</li>
+      </ol>
+      <p class="small">Newer versions then arrive by themselves.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Will it work with my car?</h2>
+    <p>This is a test version and we do not know that for every engine yet. That is why we are looking for people to try it.</p>
+    <div class="table" style="margin-top:18px"><table>
+      <tr><th>Engine</th><th>What we know</th></tr>
+      <tr><td>1.6 TDI, 2019</td><td>Data is read correctly, checked on an Octavia.</td></tr>
+      <tr><td>2.0 TDI, about 2015 to 2019</td><td>Should work, not checked on a car yet.</td></tr>
+      <tr><td>Older TDIs and those from 2020 on</td><td>Not certain. These are the ones we most want to check.</td></tr>
+      <tr><td>Engines with two DPFs</td><td>Not supported for now.</td></tr>
+    </table></div>
+    <p>If the app does not recognise your engine, it will say so. You can allow it to send a log, and we will try to add the engine. No real regeneration has been recorded on any car yet, so the announcements are not confirmed on the road either.</p>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>What it does to the car</h2>
+      <p>It only reads data. It does not start a regeneration, clear fault codes or change anything. Estimates can be wrong and do not replace a garage. If the DPF or engine light is on, follow the manufacturer’s instructions.</p>
+      <p>Some OBD2 adapters can drain the battery if the car stands for a long time.</p>
+    </div>
+    <div>
+      <h2>Your data</h2>
+      <p>It stays on your phone. If you turn on sending logs, the app sends the car name you typed, the engine name and its computer number, mileage, DPF readings, car battery data and fault codes. The VIN and location are not read.</p>
+      <p class="muted">On Android 11 and older the phone asks for the location permission, because it does not allow searching for Bluetooth devices without it.</p>
+    </div>
+  </section>
+
+  <section id="terms">
+    <h2>Terms of use</h2>
+    <ul>
+      <li><b>Use at your own risk.</b> To the extent permitted by law, the developer is not responsible for any damage to your vehicle, its control units, OBD2 adapter or mobile device resulting from the use of this app.</li>
+      <li><b>Road safety.</b> Do not operate or look at the phone while driving. The app makes its announcements by voice. Check the data only when parked, or have a passenger do it.</li>
+      <li><b>Hardware.</b> Cheap or cloned OBD2 adapters may cause communication errors with the car. Use a reliable adapter.</li>
+      <li><b>Trademarks.</b> This is an independent project and is not affiliated with Volkswagen AG or its brands VW, Audi, Škoda and SEAT. Brand names are used only to show compatibility.</li>
+    </ul>
+  </section>
+</main>
+<footer><div class="wrap"><p>Not an official app of any vehicle manufacturer. Brand names are mentioned only to show which cars it is meant for.</p><p style="margin-top:10px"><b>Created by Vedran</b></p></div></footer>
+<script>
+// An iPhone cannot open the file, so say it before the download instead of after.
+if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+  document.getElementById('get').textContent = 'Android only';
+  document.getElementById('note').textContent = 'There is no iPhone app yet. Open this page on an Android phone.';
+}
+</script>
+</body>
+</html>
