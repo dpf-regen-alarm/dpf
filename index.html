@@ -33,6 +33,8 @@ h1{font-weight:300;font-size:clamp(34px,7vw,56px);line-height:1.12;text-wrap:bal
 .get{display:inline-block;margin-top:28px;background:var(--cyan);color:#04141d;font-weight:700;font-size:19px;padding:17px 28px;border-radius:4px;text-decoration:none}
 .get:hover{background:#56c6f2}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.does{margin-top:24px;list-style:none;padding-left:0;gap:12px}
+.does li{border-left:4px solid var(--c);padding-left:14px}
 .need{margin-top:26px;max-width:34em;background:var(--card);border:1px solid var(--yellow);border-radius:4px;padding:14px 16px;font-size:17px}
 .need b{color:var(--yellow)}
 .need+.get{margin-top:20px}
@@ -71,41 +73,47 @@ footer b{color:#5bc8f5}
 <main class="wrap">
   <div class="hero">
     <div>
-      <h1>Čut ćeš kad počne regeneracija DPF-a</h1>
-      <p class="lead">Aplikacija radi u pozadini i glasom ti kaže da ne gasiš auto dok se filtar čisti. Za dizelaše VW grupe: VW, Škoda, Audi i Seat.</p>
-      <p class="need"><b>OBDeleven ne radi s ovom aplikacijom.</b> Treba ti dobar ELM327 adapter s Bluetoothom, na primjer Vgate iCar Pro BLE 4.0. Najjeftinije kopije ponekad ne znaju pročitati DPF.</p>
-      <a class="get" id="get" href="DPF-Regen-Alarm.apk" download>Preuzmi za Android</a>
+      <h1>Čut ćete kad počne regeneracija DPF-a</h1>
+      <p class="lead">Aplikacija za dizelaše VW grupe: VW, Škoda, Audi i Seat. Glasom Vas upozori da ne gasite auto dok se filtar čisti.</p>
+      <ul class="does" aria-label="Što aplikacija radi">
+        <li style="--c:var(--magenta)"><b>Javlja glasom</b> kad se regeneracija približava, kad počne i kad završi.</li>
+        <li style="--c:var(--yellow)"><b>Pokazuje stanje filtra:</b> čađu, pepeo, kilometre od zadnje regeneracije i procjenu do iduće.</li>
+        <li style="--c:var(--green)"><b>Prati i ostalo:</b> zdravlje DPF-a, akumulator, povijest regeneracija i greške motora.</li>
+        <li style="--c:var(--cyan)"><b>Radi sama u pozadini.</b> Spoji se kad upalite auto. Samo čita podatke i ništa ne mijenja na autu.</li>
+      </ul>
+      <p class="need"><b>OBDeleven ne radi s ovom aplikacijom.</b> Potreban je dobar ELM327 adapter s Bluetoothom, na primjer Vgate iCar Pro BLE 4.0. Najjeftinije kopije ponekad ne znaju pročitati DPF.</p>
+      <a class="get" id="get" href="DPF-Regen-Alarm.apk" download>Preuzmite za Android</a>
       <p class="small" id="note">Testna verzija 2.0.0, 45 MB. Besplatna za vrijeme testiranja, bez prijave i bez reklama.</p>
-      <p class="small">Preuzimanjem i korištenjem aplikacije prihvaćaš <a href="#terms">uvjete korištenja</a>.</p>
+      <p class="small">Preuzimanjem i korištenjem aplikacije prihvaćate <a href="#terms">uvjete korištenja</a>.</p>
     </div>
     <div class="phone"><img src="regeneracija.webp" width="780" height="1600" alt="Zaslon aplikacije dok regeneracija traje, s porukom da se ne gasi auto i preostalim minutama"></div>
   </div>
 
   <section>
-    <h2>Što ti kaže dok voziš</h2>
+    <h2>Što čujete dok vozite</h2>
     <div class="says">
       <p style="--c:var(--yellow)"><span>Prije početka, od 5 do 100 km ranije</span>„Regeneracija se približava, za oko 10 kilometara.”</p>
       <p style="--c:var(--magenta)"><span>Kad počne</span>„Regeneracija je u tijeku. Ne gasi auto, još oko 15 minuta.”</p>
       <p style="--c:var(--green)"><span>Na kraju</span>„Regeneracija je gotova.”</p>
     </div>
-    <p style="margin-top:20px" class="muted">Adapter odabereš jednom i ostaviš ga utaknutog. Poslije se aplikacija spaja sama kad upališ auto. Prvu najavu daje kad upozna tvoj motor, a početak i kraj javlja od prvog dana.</p>
+    <p style="margin-top:20px" class="muted">Adapter odaberete jednom i ostavite ga utaknutog. Poslije se aplikacija spaja sama kad upalite auto. Prvu najavu daje kad upozna Vaš motor, a početak i kraj javlja od prvog dana.</p>
   </section>
 
   <section>
     <h2>Zašto paziti na regeneraciju</h2>
-    <p>DPF skuplja čađu iz ispuha. Kad je se skupi dovoljno, auto ubrizga malo više goriva, zagrije filtar na oko 600&nbsp;°C i spali je. To obično traje od 10 do 20 minuta, a auto ti ne kaže da je počelo. Zato je lako ugasiti ga usred čišćenja.</p>
+    <p>DPF skuplja čađu iz ispuha. Kad je se skupi dovoljno, auto ubrizga malo više goriva, zagrije filtar na oko 600&nbsp;°C i spali je. To obično traje od 10 do 20 minuta, a auto Vam ne javi da je počelo. Zato je lako ugasiti ga usred čišćenja.</p>
     <p>Ako se to dogodi jednom, obično nije problem, jer auto poslije pokuša ponovno. Ako se ponavlja, na primjer na kratkim gradskim vožnjama:</p>
     <ul style="margin-top:14px">
       <li><b>Čađa se nakuplja.</b> Motor može trošiti više i izgubiti snagu, a na kraju se upali lampica DPF-a.</li>
       <li><b>Gorivo može završiti u ulju.</b> Dio dodatnog goriva ne izgori, pa razrjeđuje ulje koje štiti motor.</li>
       <li><b>Filtar se može začepiti ili oštetiti.</b> Tada više ne pomaže vožnja, nego servis, a ponekad i novi filtar.</li>
     </ul>
-    <p style="margin-top:18px">Kad čuješ da je regeneracija počela, vozi dalje dok ne završi, ako možeš. Ne treba juriti. Ako ipak moraš stati, ne parkiraj na suhoj travi ili lišću, jer je ispuh tada jako vruć.</p>
-    <p class="small">Općenite informacije iz priručnika proizvođača i stručnih izvora. Za svoj auto uvijek slijedi njegove upute.</p>
+    <p style="margin-top:18px">Kad čujete da je regeneracija počela, vozite dalje dok ne završi, ako možete. Ne treba juriti. Ako ipak morate stati, ne parkirajte na suhoj travi ili lišću, jer je ispuh tada jako vruć.</p>
+    <p class="small">Općenite informacije iz priručnika proizvođača i stručnih izvora. Za svoj auto uvijek slijedite njegove upute.</p>
   </section>
 
   <section>
-    <h2>Što vidiš kad pogledaš</h2>
+    <h2>Što vidite na zaslonu</h2>
     <div class="shots">
       <figure><img loading="lazy" src="stanje.webp" width="780" height="1600" alt="Zaslon Stanje: čađa, kilometri do iduće regeneracije, zadnja regeneracija i pepeo"><figcaption>Koliko je čađe u filtru i za koliko je kilometara iduća regeneracija.</figcaption></figure>
       <figure><img loading="lazy" src="zdravlje.webp" width="780" height="1600" alt="Zaslon Zdravlje DPF-a: ocjena, postotak pepela i procjena trajanja"><figcaption>U kakvom je stanju filtar i koliko otprilike još može trajati.</figcaption></figure>
@@ -115,7 +123,7 @@ footer b{color:#5bc8f5}
 
   <section class="two">
     <div>
-      <h2>Što ti treba</h2>
+      <h2>Što Vam treba</h2>
       <ul>
         <li>Dizel iz VW grupe s DPF-om.</li>
         <li>Android 8 ili noviji. Za iPhone je još nema.</li>
@@ -126,18 +134,18 @@ footer b{color:#5bc8f5}
     <div>
       <h2>Instalacija</h2>
       <ol>
-        <li>Pritisni <a href="#get" style="color:var(--cyan)">Preuzmi za Android</a> i otvori preuzetu datoteku.</li>
-        <li>Ako mobitel pita, dopusti pregledniku instalaciju aplikacija.</li>
-        <li>Aplikacija još nije na Google Playu. Ako mobitel ponudi sigurnosnu provjeru, pusti ga da je obavi. Ako samo javi da ne poznaje programera, pritisni <b>Više pojedinosti</b>, pa <b>Svejedno instaliraj</b>.</li>
-        <li>Utakni adapter u OBD2 priključak, obično ispod volana, i upali auto.</li>
-        <li>U aplikaciji pritisni <b>Nađi adapter</b> i odaberi ga. U postavkama Bluetootha ga ne treba uparivati.</li>
+        <li>Pritisnite <a href="#get" style="color:var(--cyan)">Preuzmite za Android</a> i otvorite preuzetu datoteku.</li>
+        <li>Ako mobitel pita, dopustite pregledniku instalaciju aplikacija.</li>
+        <li>Aplikacija još nije na Google Playu. Ako mobitel ponudi sigurnosnu provjeru, pustite ga da je obavi. Ako samo javi da ne poznaje programera, pritisnite <b>Više pojedinosti</b>, pa <b>Svejedno instaliraj</b>.</li>
+        <li>Utaknite adapter u OBD2 priključak, obično ispod volana, i upalite auto.</li>
+        <li>U aplikaciji pritisnite <b>Nađi adapter</b> i odaberite ga. U postavkama Bluetootha ga ne treba uparivati. Ako mobitel zatraži PIN, upišite 1234 ili 0000.</li>
       </ol>
       <p class="small">Novije verzije poslije stižu same.</p>
     </div>
   </section>
 
   <section>
-    <h2>Hoće li raditi na mom autu?</h2>
+    <h2>Hoće li raditi na Vašem autu?</h2>
     <p>Ovo je testna verzija i to još ne znamo za svaki motor. Zato tražimo ljude koji će probati.</p>
     <div class="table" style="margin-top:18px"><table>
       <tr><th>Motor</th><th>Što znamo</th></tr>
@@ -147,18 +155,18 @@ footer b{color:#5bc8f5}
       <tr><td>Stariji TDI i ostali od 2020.</td><td>Nije sigurno, baš ih želimo provjeriti.</td></tr>
       <tr><td>Motori s dva DPF-a</td><td>Zasad nisu podržani.</td></tr>
     </table></div>
-    <p>Ako tvoj motor ne prepozna, aplikacija će to reći. Možeš joj dopustiti da pošalje zapis, pa ćemo ga pokušati dodati. Prava regeneracija još nije snimljena ni na jednom autu, pa ni najave još nisu potvrđene u vožnji.</p>
+    <p>Ako Vaš motor ne prepozna, aplikacija će to reći. Možete joj dopustiti da pošalje zapis, pa ćemo ga pokušati dodati. Prava regeneracija još nije snimljena ni na jednom autu, pa ni najave još nisu potvrđene u vožnji.</p>
   </section>
 
   <section class="two">
     <div>
       <h2>Što radi s autom</h2>
-      <p>Samo čita podatke. Ne pokreće regeneraciju, ne briše greške i ništa ne mijenja. Procjene mogu pogriješiti i nisu zamjena za servis. Ako svijetli lampica DPF-a ili motora, slijedi upute proizvođača.</p>
+      <p>Samo čita podatke. Ne pokreće regeneraciju, ne briše greške i ništa ne mijenja. Procjene mogu pogriješiti i nisu zamjena za servis. Ako svijetli lampica DPF-a ili motora, slijedite upute proizvođača.</p>
       <p>Neki OBD2 adapteri mogu isprazniti akumulator ako auto dugo stoji.</p>
     </div>
     <div>
-      <h2>Tvoji podaci</h2>
-      <p>Ostaju na mobitelu. Ako uključiš slanje zapisa, šalju se upisani naziv auta, naziv motora i oznaka njegovog računala, kilometraža, očitanja DPF-a, podaci o akumulatoru i greške motora. Broj šasije i lokacija se ne čitaju.</p>
+      <h2>Vaši podaci</h2>
+      <p>Ostaju na mobitelu. Ako uključite slanje zapisa, šalju se upisani naziv auta, naziv motora i oznaka njegovog računala, kilometraža, očitanja DPF-a, podaci o akumulatoru i greške motora. Broj šasije i lokacija se ne čitaju.</p>
       <p class="muted">Na Androidu 11 i starijima mobitel traži dozvolu za lokaciju, jer bez nje ne dopušta traženje Bluetooth uređaja.</p>
     </div>
   </section>
@@ -167,8 +175,8 @@ footer b{color:#5bc8f5}
     <h2>Uvjeti korištenja</h2>
     <ul>
       <li><b>Na vlastitu odgovornost.</b> U mjeri u kojoj to zakon dopušta, autor ne odgovara za štetu na vozilu, njegovim računalima, OBD2 adapteru ili mobitelu nastalu korištenjem aplikacije.</li>
-      <li><b>Sigurnost u vožnji.</b> Dok voziš, ne diraj i ne gledaj mobitel. Aplikacija javlja glasom. Podatke gledaj kad je auto parkiran ili neka ih gleda suputnik.</li>
-      <li><b>Adapter.</b> Jeftini i kopirani OBD2 adapteri mogu izazvati smetnje u komunikaciji s autom. Koristi pouzdan adapter.</li>
+      <li><b>Sigurnost u vožnji.</b> Dok vozite, ne dirajte i ne gledajte mobitel. Aplikacija javlja glasom. Podatke gledajte kad je auto parkiran ili neka ih gleda suputnik.</li>
+      <li><b>Adapter.</b> Jeftini i kopirani OBD2 adapteri mogu izazvati smetnje u komunikaciji s autom. Koristite pouzdan adapter.</li>
       <li><b>Žigovi.</b> Ovo je neovisan projekt i nije povezan s tvrtkom Volkswagen AG ni s markama VW, Audi, Škoda i Seat. Nazivi marki služe samo da se zna za koje je aute aplikacija.</li>
     </ul>
   </section>
@@ -178,7 +186,7 @@ footer b{color:#5bc8f5}
 // An iPhone cannot open the file, so say it before the download instead of after.
 if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
   document.getElementById('get').textContent = 'Samo za Android';
-  document.getElementById('note').textContent = 'Za iPhone aplikacije još nema. Otvori ovu stranicu na Android mobitelu.';
+  document.getElementById('note').textContent = 'Za iPhone aplikacije još nema. Otvorite ovu stranicu na Android mobitelu.';
 }
 </script>
 </body>
