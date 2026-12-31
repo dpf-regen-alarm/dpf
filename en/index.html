@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DPF Regen Alarm: tells you by voice when the DPF regenerates</title>
-<meta name="description" content="Android app for VW Group diesels. It runs in the background and tells you by voice when a DPF regeneration is coming up, when it starts and when it ends.">
+<title>DPF Regen Alarm: tells you by voice when the DPF of a TDI regenerates</title>
+<meta name="description" content="Android app for TDI engines: VW, Škoda, Audi and SEAT. It runs in the background and tells you by voice when a DPF regeneration is coming up, when it starts and when it ends.">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:title" content="DPF Regen Alarm">
-<meta property="og:description" content="Speaks before a DPF regeneration, when it starts and when it ends. Shows soot, ash and filter health. For VW, Škoda, Audi and SEAT diesels. Android only, test version.">
-<meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/en/share-3.jpg">
+<meta property="og:description" content="For TDI engines: VW, Škoda, Audi and SEAT. Speaks before a DPF regeneration, when it starts and when it ends. Shows soot, ash and filter health. Android only, test version.">
+<meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/en/share-4.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://dpf-regen-alarm.github.io/dpf/en/">
@@ -30,6 +30,7 @@ header a{margin-left:auto;color:var(--ink);font-size:16px;padding:10px 0 10px 14
 .small a{color:var(--ink)}
 .hero{display:grid;gap:30px;padding-top:22px;padding-bottom:52px}
 h1{font-weight:750;letter-spacing:-.025em;font-size:clamp(35px,7vw,56px);line-height:1.08;text-wrap:balance}
+.lead b{color:var(--ink)}
 .lead{color:var(--soft);font-size:19px;margin-top:18px;max-width:34em}
 .get{display:inline-block;margin-top:28px;background:var(--ink);color:#000;font-weight:700;font-size:19px;padding:17px 32px;border-radius:99px;text-decoration:none}
 .get:hover{background:#dcdcdc}
@@ -83,7 +84,7 @@ footer b{color:var(--ink)}
     </div>
     <div>
       <h1>You will hear when the DPF regeneration starts</h1>
-      <p class="lead">An app for VW Group diesels: VW, Škoda, Audi and SEAT. It tells you by voice to keep the engine on while the filter is being cleaned.</p>
+      <p class="lead"><b>For TDI engines: VW, Škoda, Audi and SEAT.</b> It tells you by voice to keep the engine on while the filter is being cleaned.</p>
       <ul class="does" aria-label="What the app does">
         <li style="--c:var(--orange)"><b>Speaks up</b> when a regeneration is coming, when it starts and when it ends.</li>
         <li><b>Shows the state of the filter:</b> soot, ash, distance since the last regeneration and an estimate until the next one.</li>
@@ -145,7 +146,7 @@ footer b{color:var(--ink)}
     <div>
       <h2>What you need</h2>
       <ul>
-        <li>A VW Group diesel with a DPF.</li>
+        <li>A VW, Škoda, Audi or SEAT with a TDI engine and a DPF.</li>
         <li>Android 8 or newer. There is no iPhone version yet.</li>
         <li><b>An OBD2 adapter (ELM327) with Bluetooth</b>, classic or LE. One example is the <b>Vgate iCar Pro BLE 4.0</b>. WiFi adapters do not work, and neither does the OBDeleven device, which is made only for its own app.</li>
         <li class="muted">Tested with a <b>Vgate</b> adapter that shows up in the app as <b>IOS-Vlink</b>. The cheapest adapters may need several attempts to connect, so we do not recommend them.</li>
@@ -199,7 +200,7 @@ footer b{color:var(--ink)}
       <li><b>Use at your own risk.</b> To the extent permitted by law, the developer is not responsible for any damage to your vehicle, its control units, OBD2 adapter or mobile device resulting from the use of this app.</li>
       <li><b>Road safety.</b> Do not operate or look at the phone while driving. The app makes its announcements by voice. Check the data only when parked, or have a passenger do it.</li>
       <li><b>Hardware.</b> Cheap or cloned OBD2 adapters may cause communication errors with the car. Use a reliable adapter.</li>
-      <li><b>Trademarks.</b> This is an independent project and is not affiliated with Volkswagen AG or its brands VW, Audi, Škoda and SEAT. Brand names are used only to show compatibility.</li>
+      <li><b>Trademarks.</b> This is an independent project and is not affiliated with Volkswagen AG or its brands VW, Audi, Škoda and SEAT. Brand names and the letters TDI are used only to show compatibility.</li>
     </ul>
   </section>
 </main>
