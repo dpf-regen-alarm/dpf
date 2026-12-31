@@ -57,6 +57,9 @@ h2{font-weight:700;letter-spacing:-.015em;font-size:29px;line-height:1.2;margin-
 .shots figure{display:grid;gap:12px;align-content:start}
 .shots img{border:1px solid var(--line);border-radius:26px}
 figcaption{color:var(--soft);font-size:16px}
+.rings{max-width:860px;margin-top:34px;display:grid;gap:12px}
+.rings div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,46%),1fr));gap:12px}
+.rings img{display:block;width:100%;height:auto;border-radius:20px}
 ul,ol{padding-left:1.25em;display:grid;gap:10px;max-width:44em}
 li::marker{color:var(--orange)}
 .two{display:grid;gap:36px}
@@ -79,7 +82,7 @@ footer b{color:var(--ink)}
 <main class="wrap">
   <div class="hero">
     <div class="film">
-      <video id="film" src="film.mp4" poster="film.webp" width="720" height="934" autoplay muted loop playsinline aria-label="Filmić: aplikacija glasom javi da se regeneracija približava, da je počela i da je gotova, a zatim pokaže čađu, pepeo i potvrđene motore."></video>
+      <video id="film" src="film.mp4?2" poster="film.webp?2" width="720" height="934" autoplay muted loop playsinline aria-label="Filmić: aplikacija glasom javi da se regeneracija približava, da je počela i da je gotova, a zatim pokaže čađu, pepeo i potvrđene motore."></video>
       <button type="button" id="hold" aria-label="Zaustavi filmić"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
     </div>
     <div>
@@ -136,9 +139,10 @@ footer b{color:var(--ink)}
     <h2>Što vidite na zaslonu</h2>
     <div class="shots">
       <figure><img loading="lazy" src="regeneracija.webp" width="780" height="1600" alt="Zaslon aplikacije dok regeneracija traje, s porukom da se ne gasi auto i preostalim minutama"><figcaption>Dok regeneracija traje: ne gasite auto i još koliko minuta.</figcaption></figure>
-      <figure><img loading="lazy" src="stanje.webp?2" width="780" height="1600" alt="Zaslon Stanje: čađa, kilometri do iduće regeneracije, zadnja regeneracija i pepeo"><figcaption>Koliko je čađe u filtru i za koliko je kilometara iduća regeneracija.</figcaption></figure>
+      <figure><img loading="lazy" src="stanje.webp?3" width="780" height="1600" alt="Zaslon Stanje: čađa, kilometri do iduće regeneracije, zadnja regeneracija i pepeo"><figcaption>Koliko je čađe u filtru i za koliko je kilometara iduća regeneracija.</figcaption></figure>
       <figure><img loading="lazy" src="zdravlje.webp?2" width="780" height="1600" alt="Zaslon Zdravlje DPF-a: ocjena, postotak pepela i okvirni raspon trajanja"><figcaption>U kakvom je stanju filtar i koliko je pun pepela. Trajanje je samo okvirna procjena.</figcaption></figure>
     </div>
+    <figure class="rings"><div><img loading="lazy" src="krug-1.webp" width="540" height="460" alt="Krug na 40 posto, bijel"><img loading="lazy" src="krug-2.webp" width="540" height="460" alt="Krug na 70 posto, prelazi u žutu"><img loading="lazy" src="krug-3.webp" width="540" height="460" alt="Krug na 95 posto, kraj je narančast"><img loading="lazy" src="krug-4.webp" width="540" height="460" alt="Regeneracija traje, cijeli krug je narančast"></div><figcaption>Krug se zagrijava kako se regeneracija približava, od bijele prema narančastoj. Kad počne, cijeli je narančast.</figcaption></figure>
     <p style="margin-top:22px" class="muted">Tu su i povijest regeneracija i greške motora. Aplikacija govori hrvatski, srpski, slovenski, engleski, njemački i poljski.</p>
   </section>
 
