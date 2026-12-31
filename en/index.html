@@ -28,7 +28,7 @@ header img{width:40px;height:40px;border-radius:9px}
 header b{font-weight:700;font-size:20px}
 header a{margin-left:auto;color:var(--ink);font-size:16px;padding:10px 0 10px 14px}
 .small a{color:var(--ink)}
-.hero{display:grid;gap:36px;padding-top:44px;padding-bottom:52px}
+.hero{display:grid;gap:30px;padding-top:22px;padding-bottom:52px}
 h1{font-weight:750;letter-spacing:-.025em;font-size:clamp(35px,7vw,56px);line-height:1.08;text-wrap:balance}
 .lead{color:var(--soft);font-size:19px;margin-top:18px;max-width:34em}
 .get{display:inline-block;margin-top:28px;background:var(--ink);color:#000;font-weight:700;font-size:19px;padding:17px 32px;border-radius:99px;text-decoration:none}
@@ -40,15 +40,19 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow);outline-of
 .need b{color:var(--yellow)}
 .need+.get{margin-top:20px}
 .small{color:var(--soft);font-size:15px;margin-top:12px}
-.phone{justify-self:center;width:min(290px,78vw);border:9px solid #1c1c1c;border-radius:38px;overflow:hidden}
-.phone img,.shots img{display:block;width:100%;height:auto}
+.film{position:relative;justify-self:center;width:100%;max-width:440px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:720/934;background:#000}
+.film button{position:absolute;right:0;top:0;width:48px;height:48px;border:0;border-radius:50%;background:#262626cc;color:#fff;display:grid;place-items:center;cursor:pointer}
+.film button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.film svg{width:20px;height:20px;fill:currentColor}
+.shots img{display:block;width:100%;height:auto}
 section{border-top:1px solid var(--line);padding:44px 0}
 h2{font-weight:700;letter-spacing:-.015em;font-size:29px;line-height:1.2;margin-bottom:22px}
 .says{display:grid;gap:14px}
 .says p+p{margin-top:0}
 .says p{background:var(--b,var(--card));border-radius:22px;padding:20px;font-size:19px}
 .says span{display:block;color:var(--s,var(--soft));font-size:15px;margin-bottom:4px}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px;max-width:640px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px;max-width:860px}
 .shots figure{display:grid;gap:12px;align-content:start}
 .shots img{border:1px solid var(--line);border-radius:26px}
 figcaption{color:var(--soft);font-size:16px}
@@ -65,7 +69,7 @@ section p{max-width:44em}
 .muted{color:var(--soft)}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding:26px 0 44px}
 footer b{color:var(--ink)}
-@media(min-width:760px){.hero{grid-template-columns:1.25fr 1fr;align-items:center}.says{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
+@media(min-width:760px){.hero{grid-template-columns:1.15fr 1fr;gap:52px;align-items:center;padding-top:44px}.film{order:2}.says{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -73,6 +77,10 @@ footer b{color:var(--ink)}
 <header><div class="wrap"><img src="../ikona.png" alt="" width="40" height="40"><b>DPF Regen Alarm</b><a href="../" lang="hr" hreflang="hr">Hrvatski</a></div></header>
 <main class="wrap">
   <div class="hero">
+    <div class="film">
+      <video id="film" src="film.mp4" poster="film.webp" width="720" height="934" autoplay muted loop playsinline aria-label="Short film: the app tells you by voice that a regeneration is coming, that it has started and that it is complete, then shows soot, ash and the confirmed engines."></video>
+      <button type="button" id="hold" aria-label="Pause the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+    </div>
     <div>
       <h1>You will hear when the DPF regeneration starts</h1>
       <p class="lead">An app for VW Group diesels: VW, Škoda, Audi and SEAT. It tells you by voice to keep the engine on while the filter is being cleaned.</p>
@@ -87,7 +95,6 @@ footer b{color:var(--ink)}
       <p class="small" id="note">Test version 2.0.0, 45 MB. Free during testing, no account and no ads.</p>
       <p class="small">By downloading and using this app, you agree to the <a href="#terms">terms of use</a>.</p>
     </div>
-    <div class="phone"><img src="regeneration.webp" width="780" height="1600" alt="App screen during a regeneration, telling you to keep the engine on and how many minutes are left"></div>
   </div>
 
   <section>
@@ -116,6 +123,7 @@ footer b{color:var(--ink)}
   <section>
     <h2>What you see when you look</h2>
     <div class="shots">
+      <figure><img loading="lazy" src="regeneration.webp" width="780" height="1600" alt="App screen during a regeneration, telling you to keep the engine on and how many minutes are left"><figcaption>During a regeneration: keep the engine on, and how many minutes are left.</figcaption></figure>
       <figure><img loading="lazy" src="status.webp" width="780" height="1600" alt="Status screen: soot, distance to the next regeneration, last regeneration and ash"><figcaption>How much soot is in the filter and how far away the next regeneration is.</figcaption></figure>
       <figure><img loading="lazy" src="health.webp" width="780" height="1600" alt="DPF health screen: rating, ash percentage and expected life"><figcaption>What condition the filter is in and roughly how long it may last.</figcaption></figure>
     </div>
@@ -191,6 +199,18 @@ if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
   document.getElementById('get').textContent = 'Android only';
   document.getElementById('note').textContent = 'There is no iPhone app yet. Open this page on an Android phone.';
 }
+
+// The film plays by itself without sound. The button shows what really happens, also when the phone does not allow autoplay.
+const film = document.getElementById('film'), hold = document.getElementById('hold');
+const show = () => {
+  hold.setAttribute('aria-label', film.paused ? 'Play the film' : 'Pause the film');
+  hold.querySelector('path').setAttribute('d', film.paused ? 'M7 4l13 8-13 8z' : 'M6 4h4v16H6zM14 4h4v16h-4z');
+};
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { film.autoplay = false; film.pause(); }
+film.addEventListener('play', show);
+film.addEventListener('pause', show);
+hold.addEventListener('click', () => film.paused ? film.play().catch(show) : film.pause());
+show();
 </script>
 </body>
 </html>
