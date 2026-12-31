@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DPF Regen Alarm: tells you by voice when the DPF regenerates</title>
 <meta name="description" content="Android app for VW Group diesels. It runs in the background and tells you by voice when a DPF regeneration is coming up, when it starts and when it ends.">
-<meta name="theme-color" content="#0f2a3d">
+<meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:title" content="DPF Regen Alarm">
 <meta property="og:description" content="Speaks before a DPF regeneration, when it starts and when it ends. Shows soot, ash and filter health. For VW, Škoda, Audi and SEAT diesels. Android only, test version.">
-<meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/en/share-2.jpg">
+<meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/en/share-3.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://dpf-regen-alarm.github.io/dpf/en/">
@@ -17,44 +17,43 @@
 <link rel="alternate" hreflang="en" href="https://dpf-regen-alarm.github.io/dpf/en/">
 <link rel="icon" href="../ikona.png">
 <style>
-:root{--bg:#0b1620;--card:#10212e;--top:#0f2a3d;--line:#2a4152;--ink:#f4f8fb;--soft:#a5b6c3;--cyan:#1fb0ea;--magenta:#ec1380;--yellow:#ffd21f;--green:#3dbd7d}
+:root{--bg:#000;--card:#141414;--line:#2b2b2b;--ink:#fff;--soft:#a3a3a3;--orange:#ff5a1f;--yellow:#ffc83d;--green:#35d07f}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{background:var(--top)}
+header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px}
 header img{width:40px;height:40px;border-radius:9px}
-header b{font-weight:400;font-size:21px}
+header b{font-weight:700;font-size:20px}
 header a{margin-left:auto;color:var(--ink);font-size:16px;padding:10px 0 10px 14px}
-.small a{color:var(--cyan)}
-.rainbow{height:4px;background:linear-gradient(90deg,var(--cyan),#7a5bc7,var(--magenta),#f4703a,var(--yellow),var(--green))}
+.small a{color:var(--ink)}
 .hero{display:grid;gap:36px;padding-top:44px;padding-bottom:52px}
-h1{font-weight:300;font-size:clamp(34px,7vw,56px);line-height:1.12;text-wrap:balance}
+h1{font-weight:750;letter-spacing:-.025em;font-size:clamp(35px,7vw,56px);line-height:1.08;text-wrap:balance}
 .lead{color:var(--soft);font-size:19px;margin-top:18px;max-width:34em}
-.get{display:inline-block;margin-top:28px;background:var(--cyan);color:#04141d;font-weight:700;font-size:19px;padding:17px 28px;border-radius:4px;text-decoration:none}
-.get:hover{background:#56c6f2}
+.get{display:inline-block;margin-top:28px;background:var(--ink);color:#000;font-weight:700;font-size:19px;padding:17px 32px;border-radius:99px;text-decoration:none}
+.get:hover{background:#dcdcdc}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .does{margin-top:24px;list-style:none;padding-left:0;gap:12px}
-.does li{border-left:4px solid var(--c);padding-left:14px}
-.need{margin-top:26px;max-width:34em;background:var(--card);border:1px solid var(--yellow);border-radius:4px;padding:14px 16px;font-size:17px}
+.does li{border-left:4px solid var(--c,#4a4a4a);border-radius:2px;padding-left:14px}
+.need{margin-top:26px;max-width:34em;background:var(--card);border-radius:20px;padding:16px 20px;font-size:17px}
 .need b{color:var(--yellow)}
 .need+.get{margin-top:20px}
 .small{color:var(--soft);font-size:15px;margin-top:12px}
-.phone{justify-self:center;width:min(290px,78vw);border:9px solid #05090d;border-radius:30px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.phone{justify-self:center;width:min(290px,78vw);border:9px solid #1c1c1c;border-radius:38px;overflow:hidden}
 .phone img,.shots img{display:block;width:100%;height:auto}
 section{border-top:1px solid var(--line);padding:44px 0}
-h2{font-weight:300;font-size:30px;line-height:1.2;margin-bottom:22px}
+h2{font-weight:700;letter-spacing:-.015em;font-size:29px;line-height:1.2;margin-bottom:22px}
 .says{display:grid;gap:14px}
 .says p+p{margin-top:0}
-.says p{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);padding:18px;font-size:19px}
-.says span{display:block;color:var(--soft);font-size:15px;margin-bottom:4px}
+.says p{background:var(--b,var(--card));border-radius:22px;padding:20px;font-size:19px}
+.says span{display:block;color:var(--s,var(--soft));font-size:15px;margin-bottom:4px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px;max-width:640px}
 .shots figure{display:grid;gap:12px;align-content:start}
-.shots img{border:1px solid var(--line);border-radius:14px}
+.shots img{border:1px solid var(--line);border-radius:26px}
 figcaption{color:var(--soft);font-size:16px}
 ul,ol{padding-left:1.25em;display:grid;gap:10px;max-width:44em}
-li::marker{color:var(--cyan)}
+li::marker{color:var(--orange)}
 .two{display:grid;gap:36px}
 h3{font-size:18px;margin-bottom:12px}
 .table{overflow-x:auto}
@@ -65,23 +64,23 @@ p+p,.table+p{margin-top:14px}
 section p{max-width:44em}
 .muted{color:var(--soft)}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding:26px 0 44px}
-footer b{color:#5bc8f5}
+footer b{color:var(--ink)}
 @media(min-width:760px){.hero{grid-template-columns:1.25fr 1fr;align-items:center}.says{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><img src="../ikona.png" alt="" width="40" height="40"><b>DPF Regen Alarm</b><a href="../" lang="hr" hreflang="hr">Hrvatski</a></div><div class="rainbow"></div></header>
+<header><div class="wrap"><img src="../ikona.png" alt="" width="40" height="40"><b>DPF Regen Alarm</b><a href="../" lang="hr" hreflang="hr">Hrvatski</a></div></header>
 <main class="wrap">
   <div class="hero">
     <div>
       <h1>You will hear when the DPF regeneration starts</h1>
       <p class="lead">An app for VW Group diesels: VW, Škoda, Audi and SEAT. It tells you by voice to keep the engine on while the filter is being cleaned.</p>
       <ul class="does" aria-label="What the app does">
-        <li style="--c:var(--magenta)"><b>Speaks up</b> when a regeneration is coming, when it starts and when it ends.</li>
-        <li style="--c:var(--yellow)"><b>Shows the state of the filter:</b> soot, ash, distance since the last regeneration and an estimate until the next one.</li>
-        <li style="--c:var(--green)"><b>Follows the rest:</b> DPF health, car battery, regeneration history and engine fault codes.</li>
-        <li style="--c:var(--cyan)"><b>Works by itself in the background.</b> It connects when you start the car. It only reads data and changes nothing on the car.</li>
+        <li style="--c:var(--orange)"><b>Speaks up</b> when a regeneration is coming, when it starts and when it ends.</li>
+        <li><b>Shows the state of the filter:</b> soot, ash, distance since the last regeneration and an estimate until the next one.</li>
+        <li><b>Follows the rest:</b> DPF health, car battery, regeneration history and engine fault codes.</li>
+        <li><b>Works by itself in the background.</b> It connects when you start the car. It only reads data and changes nothing on the car.</li>
       </ul>
       <p class="need"><b>OBDeleven does not work with this app.</b> You need a good ELM327 adapter with Bluetooth, for example the Vgate iCar Pro BLE 4.0. The cheapest clones sometimes cannot read the DPF.</p>
       <a class="get" id="get" href="../DPF-Regen-Alarm.apk" download>Download for Android</a>
@@ -94,9 +93,9 @@ footer b{color:#5bc8f5}
   <section>
     <h2>What it tells you while you drive</h2>
     <div class="says">
-      <p style="--c:var(--yellow)"><span>Before it starts, 5 to 100 km ahead</span>“Regeneration is coming up, in about 10 kilometres.”</p>
-      <p style="--c:var(--magenta)"><span>When it starts</span>“Regeneration is running. Keep the engine on, about 15 minutes left.”</p>
-      <p style="--c:var(--green)"><span>At the end</span>“Regeneration is complete.”</p>
+      <p><span>Before it starts, 5 to 100 km ahead</span>“Regeneration is coming up, in about 10 kilometres.”</p>
+      <p style="--b:var(--orange);--s:#fff;font-weight:600"><span>When it starts</span>“Regeneration is running. Keep the engine on, about 15 minutes left.”</p>
+      <p><span>At the end</span>“Regeneration is complete.”</p>
     </div>
     <p style="margin-top:20px" class="muted">You choose the adapter once and leave it plugged in. After that the app connects by itself when you start the car. Advance warnings begin once it has got to know your engine. The start and the end are announced from day one.</p>
   </section>
@@ -136,7 +135,7 @@ footer b{color:#5bc8f5}
     <div>
       <h2>Installation</h2>
       <ol>
-        <li>Tap <a href="#get" style="color:var(--cyan)">Download for Android</a> and open the downloaded file.</li>
+        <li>Tap <a href="#get" style="color:var(--ink)">Download for Android</a> and open the downloaded file.</li>
         <li>If the phone asks, allow the browser to install apps.</li>
         <li>The app is not on Google Play yet. If the phone offers a security scan, let it run. If it only says that it does not know the developer, tap <b>More details</b>, then <b>Install anyway</b>.</li>
         <li>Plug the adapter into the OBD2 port, usually below the steering wheel, and start the car.</li>
