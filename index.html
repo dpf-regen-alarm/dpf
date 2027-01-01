@@ -91,7 +91,7 @@ footer b{color:var(--ink)}
       <ul class="does" aria-label="Što aplikacija radi">
         <li style="--c:var(--orange)"><b>Javlja glasom</b> kad se regeneracija približava, kad počne i kad završi.</li>
         <li><b>Pokazuje stanje filtra:</b> čađu, pepeo, kilometre od zadnje regeneracije i procjenu do iduće.</li>
-        <li><b>Prati i ostalo:</b> zdravlje DPF-a, akumulator, povijest regeneracija i greške motora.</li>
+        <li><b>Prati i ostalo:</b> zdravlje DPF-a, akumulator i kad ga alternator puni, povijest regeneracija i greške motora.</li>
         <li><b>Radi sama u pozadini.</b> Spoji se kad upalite auto. Samo čita podatke i ništa ne mijenja na autu.</li>
       </ul>
       <p class="need"><b>OBDeleven ne radi s ovom aplikacijom.</b> Potreban je dobar ELM327 adapter s Bluetoothom, na primjer Vgate iCar Pro BLE 4.0. Najjeftinije kopije ponekad ne znaju pročitati DPF.</p>
@@ -118,7 +118,9 @@ footer b{color:var(--ink)}
       <li><b>Koliko je filtar pun pepela.</b> Pepeo ostaje nakon svake regeneracije i vožnjom ne nestaje.</li>
       <li><b>Čađu i kilometre od zadnje regeneracije.</b></li>
       <li><b>Spremljene greške motora,</b> i kad lampica ne svijetli.</li>
+      <li><b>Slaže li se kilometraža</b> s računalom motora, ako ga ono javlja.</li>
     </ul>
+    <div class="shots" style="margin:26px 0;max-width:560px"><figure><img loading="lazy" src="kupnja-1.webp" width="780" height="1600" alt="Pregled prije kupnje: ocjena, upisana kilometraža i pepeo"><figcaption>Kratka ocjena i što provjeriti.</figcaption></figure><figure><img loading="lazy" src="kupnja-2.webp" width="780" height="1600" alt="Pregled prije kupnje: razlika u kilometraži, greške i zadnje brisanje grešaka"><figcaption>Kilometraža, greške i kad su zadnji put brisane. Primjer.</figcaption></figure></div>
     <p class="small">Pepeo čitamo na motorima DGTE, CRMB, CRLB, CUNA i DTSB, a na CAYC-u još ne. Pepeo računa sam auto, pa se nakon zamjene filtra može vratiti na nulu. Aplikacija ne može pouzdano otkriti izrezan DPF i nije zamjena za pregled na servisu.</p>
   </section>
 
@@ -132,6 +134,7 @@ footer b{color:var(--ink)}
       <li><b>Filtar se može začepiti ili oštetiti.</b> Tada više ne pomaže vožnja, nego servis, a ponekad i novi filtar.</li>
     </ul>
     <p style="margin-top:18px">Kad čujete da je regeneracija počela, vozite dalje dok ne završi, ako možete. Ne treba juriti. Ako ipak morate stati, ne parkirajte na suhoj travi ili lišću, jer je ispuh tada jako vruć.</p>
+    <p>Na duljoj brzoj vožnji filtar se može malo očistiti i sam, bez dodatnog goriva. To aplikacija ne najavljuje, jer tada auto smijete ugasiti.</p>
     <p class="small">Općenite informacije iz priručnika proizvođača i stručnih izvora. Za svoj auto uvijek slijedite njegove upute.</p>
   </section>
 

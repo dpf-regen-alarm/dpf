@@ -91,7 +91,7 @@ footer b{color:var(--ink)}
       <ul class="does" aria-label="What the app does">
         <li style="--c:var(--orange)"><b>Speaks up</b> when a regeneration is coming, when it starts and when it ends.</li>
         <li><b>Shows the state of the filter:</b> soot, ash, distance since the last regeneration and an estimate until the next one.</li>
-        <li><b>Follows the rest:</b> DPF health, car battery, regeneration history and engine fault codes.</li>
+        <li><b>Follows the rest:</b> DPF health, the car battery and when the alternator charges it, regeneration history and engine fault codes.</li>
         <li><b>Works by itself in the background.</b> It connects when you start the car. It only reads data and changes nothing on the car.</li>
       </ul>
       <p class="need"><b>OBDeleven does not work with this app.</b> You need a good ELM327 adapter with Bluetooth, for example the Vgate iCar Pro BLE 4.0. The cheapest clones sometimes cannot read the DPF.</p>
@@ -118,7 +118,9 @@ footer b{color:var(--ink)}
       <li><b>How full of ash the filter is.</b> Ash stays after every regeneration, and driving does not remove it.</li>
       <li><b>Soot and the distance since the last regeneration.</b></li>
       <li><b>Stored engine faults,</b> even when the light is off.</li>
+      <li><b>Whether the mileage matches</b> the engine computer, if the computer tells it.</li>
     </ul>
+    <div class="shots" style="margin:26px 0;max-width:560px"><figure><img loading="lazy" src="buying-1.webp" width="780" height="1600" alt="Check before buying: verdict, typed mileage and ash"><figcaption>A short verdict and what to look into.</figcaption></figure><figure><img loading="lazy" src="buying-2.webp" width="780" height="1600" alt="Check before buying: difference in mileage, faults and when they were last cleared"><figcaption>Mileage, faults and when they were last cleared. An example.</figcaption></figure></div>
     <p class="small">We read the ash on DGTE, CRMB, CRLB, CUNA and DTSB engines, not yet on CAYC. The car itself calculates the ash, so it can be reset to zero after a filter change. The app cannot reliably detect a removed DPF and does not replace an inspection at a garage.</p>
   </section>
 
@@ -132,6 +134,7 @@ footer b{color:var(--ink)}
       <li><b>The filter can clog or get damaged.</b> Driving no longer helps then. It takes a garage, and sometimes a new filter.</li>
     </ul>
     <p style="margin-top:18px">When you hear that a regeneration has started, keep driving until it is complete if you can. There is no need to speed. If you do have to stop, do not park on dry grass or leaves, because the exhaust is very hot.</p>
+    <p>On a longer fast drive the filter can also clean itself a little, without extra fuel. The app does not announce that, because you can switch the engine off at any time.</p>
     <p class="small">General information from manufacturer manuals and technical sources. Always follow the instructions for your own car.</p>
   </section>
 
