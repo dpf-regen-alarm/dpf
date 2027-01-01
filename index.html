@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="DPF Regen Alarm">
 <meta property="og:description" content="Za TDI motore: VW, Škoda, Audi i Seat. Glasom javlja prije regeneracije DPF-a, kad počne i kad završi. Pokazuje čađu, pepeo i zdravlje filtra. Samo Android, testna verzija.">
-<meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/podijeli-4.jpg">
+<meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/podijeli-5.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://dpf-regen-alarm.github.io/dpf/">
@@ -26,17 +26,17 @@ header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px}
 header img{width:40px;height:40px;border-radius:9px}
 header b{font-weight:700;font-size:20px}
+header b span,.small a{color:var(--orange)}
 header a{margin-left:auto;color:var(--ink);font-size:16px;padding:10px 0 10px 14px}
-.small a{color:var(--ink)}
 .hero{display:grid;gap:30px;padding-top:22px;padding-bottom:52px}
 h1{font-weight:750;letter-spacing:-.025em;font-size:clamp(35px,7vw,56px);line-height:1.08;text-wrap:balance}
 .lead b{color:var(--ink)}
 .lead{color:var(--soft);font-size:19px;margin-top:18px;max-width:34em}
-.get{display:inline-block;margin-top:28px;background:var(--ink);color:#000;font-weight:700;font-size:19px;padding:17px 32px;border-radius:99px;text-decoration:none}
-.get:hover{background:#dcdcdc}
+.get{display:inline-block;margin-top:28px;background:var(--orange);color:#000;font-weight:700;font-size:19px;padding:17px 32px;border-radius:99px;text-decoration:none}
+.get:hover{background:#ff7340}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .does{margin-top:24px;list-style:none;padding-left:0;gap:12px}
-.does li{border-left:4px solid var(--c,#4a4a4a);border-radius:2px;padding-left:14px}
+.does li{border-left:4px solid var(--c,var(--orange));border-radius:2px;padding-left:14px}
 .need{margin-top:26px;max-width:34em;background:var(--card);border-radius:20px;padding:16px 20px;font-size:17px}
 .need b{color:var(--yellow)}
 .need+.get{margin-top:20px}
@@ -78,18 +78,18 @@ footer b{color:var(--ink)}
 </style>
 </head>
 <body>
-<header><div class="wrap"><img src="ikona.png" alt="" width="40" height="40"><b>DPF Regen Alarm</b><a href="en/" lang="en" hreflang="en">English</a></div></header>
+<header><div class="wrap"><img src="ikona.png" alt="" width="40" height="40"><b>DPF <span>Regen</span> Alarm</b><a href="en/" lang="en" hreflang="en">English</a></div></header>
 <main class="wrap">
   <div class="hero">
     <div class="film">
-      <video id="film" src="film.mp4?2" poster="film.webp?2" width="720" height="934" autoplay muted loop playsinline aria-label="Filmić: aplikacija glasom javi da se regeneracija približava, da je počela i da je gotova, a zatim pokaže čađu, pepeo i potvrđene motore."></video>
+      <video id="film" src="film.mp4?3" poster="film.webp?2" width="720" height="934" autoplay muted loop playsinline aria-label="Filmić: aplikacija glasom javi da se regeneracija približava, da je počela i da je gotova, a zatim pokaže čađu, pepeo i potvrđene motore."></video>
       <button type="button" id="hold" aria-label="Zaustavi filmić"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
     </div>
     <div>
       <h1>Čut ćete kad počne regeneracija DPF-a</h1>
       <p class="lead"><b>Za TDI motore: VW, Škoda, Audi i Seat.</b> Glasom Vas upozori da ne gasite auto dok se filtar čisti.</p>
       <ul class="does" aria-label="Što aplikacija radi">
-        <li style="--c:var(--orange)"><b>Javlja glasom</b> kad se regeneracija približava, kad počne i kad završi.</li>
+        <li><b>Javlja glasom</b> kad se regeneracija približava, kad počne i kad završi.</li>
         <li><b>Pokazuje stanje filtra:</b> čađu, pepeo, kilometre od zadnje regeneracije i procjenu do iduće.</li>
         <li><b>Prati i ostalo:</b> zdravlje DPF-a, akumulator i kad ga alternator puni, povijest regeneracija i greške motora.</li>
         <li><b>Radi sama u pozadini.</b> Spoji se kad upalite auto. Samo čita podatke i ništa ne mijenja na autu.</li>
@@ -120,7 +120,7 @@ footer b{color:var(--ink)}
       <li><b>Spremljene greške motora,</b> i kad lampica ne svijetli.</li>
       <li><b>Slaže li se kilometraža</b> s računalom motora, ako ga ono javlja.</li>
     </ul>
-    <div class="shots" style="margin:26px 0;max-width:560px"><figure><img loading="lazy" src="kupnja-1.webp" width="780" height="1600" alt="Pregled prije kupnje: ocjena, upisana kilometraža i pepeo"><figcaption>Kratka ocjena i što provjeriti.</figcaption></figure><figure><img loading="lazy" src="kupnja-2.webp" width="780" height="1600" alt="Pregled prije kupnje: razlika u kilometraži, greške i zadnje brisanje grešaka"><figcaption>Kilometraža, greške i kad su zadnji put brisane. Primjer.</figcaption></figure></div>
+    <div class="shots" style="margin:26px 0;max-width:560px"><figure><img loading="lazy" src="kupnja-1.webp?4" width="780" height="1600" alt="Pregled prije kupnje: ocjena, upisana kilometraža i pepeo"><figcaption>Kratka ocjena i što provjeriti.</figcaption></figure><figure><img loading="lazy" src="kupnja-2.webp?4" width="780" height="1600" alt="Pregled prije kupnje: razlika u kilometraži, greške i zadnje brisanje grešaka"><figcaption>Kilometraža, greške i kad su zadnji put brisane. Primjer.</figcaption></figure></div>
     <p class="small">Pepeo čitamo na motorima DGTE, CRMB, CRLB, CUNA i DTSB, a na CAYC-u još ne. Pepeo računa sam auto, pa se nakon zamjene filtra može vratiti na nulu. Aplikacija ne može pouzdano otkriti izrezan DPF i nije zamjena za pregled na servisu.</p>
   </section>
 
@@ -141,11 +141,11 @@ footer b{color:var(--ink)}
   <section>
     <h2>Što vidite na zaslonu</h2>
     <div class="shots">
-      <figure><img loading="lazy" src="regeneracija.webp" width="780" height="1600" alt="Zaslon aplikacije dok regeneracija traje, s porukom da se ne gasi auto i preostalim minutama"><figcaption>Dok regeneracija traje: ne gasite auto i još koliko minuta.</figcaption></figure>
-      <figure><img loading="lazy" src="stanje.webp?3" width="780" height="1600" alt="Zaslon Stanje: čađa, kilometri do iduće regeneracije, zadnja regeneracija i pepeo"><figcaption>Koliko je čađe u filtru i za koliko je kilometara iduća regeneracija.</figcaption></figure>
-      <figure><img loading="lazy" src="zdravlje.webp?2" width="780" height="1600" alt="Zaslon Zdravlje DPF-a: ocjena, postotak pepela i okvirni raspon trajanja"><figcaption>U kakvom je stanju filtar i koliko je pun pepela. Trajanje je samo okvirna procjena.</figcaption></figure>
+      <figure><img loading="lazy" src="regeneracija.webp?4" width="780" height="1600" alt="Zaslon aplikacije dok regeneracija traje, s porukom da se ne gasi auto i preostalim minutama"><figcaption>Dok regeneracija traje: ne gasite auto i još koliko minuta.</figcaption></figure>
+      <figure><img loading="lazy" src="stanje.webp?4" width="780" height="1600" alt="Zaslon Stanje: čađa, kilometri do iduće regeneracije, zadnja regeneracija i pepeo"><figcaption>Koliko je čađe u filtru i za koliko je kilometara iduća regeneracija.</figcaption></figure>
+      <figure><img loading="lazy" src="zdravlje.webp?4" width="780" height="1600" alt="Zaslon Zdravlje DPF-a: ocjena, postotak pepela i okvirni raspon trajanja"><figcaption>U kakvom je stanju filtar i koliko je pun pepela. Trajanje je samo okvirna procjena.</figcaption></figure>
     </div>
-    <figure class="rings"><div><img loading="lazy" src="krug-1.webp" width="540" height="460" alt="Krug na 40 posto, bijel"><img loading="lazy" src="krug-2.webp" width="540" height="460" alt="Krug na 70 posto, prelazi u žutu"><img loading="lazy" src="krug-3.webp" width="540" height="460" alt="Krug na 95 posto, kraj je narančast"><img loading="lazy" src="krug-4.webp" width="540" height="460" alt="Regeneracija traje, cijeli krug je narančast"></div><figcaption>Krug se zagrijava kako se regeneracija približava, od bijele prema narančastoj. Kad počne, cijeli je narančast.</figcaption></figure>
+    <figure class="rings"><div><img loading="lazy" src="krug-1.webp?4" width="540" height="460" alt="Krug na 40 posto, bijel"><img loading="lazy" src="krug-2.webp?4" width="540" height="460" alt="Krug na 70 posto, prelazi u žutu"><img loading="lazy" src="krug-3.webp?4" width="540" height="460" alt="Krug na 95 posto, kraj je narančast"><img loading="lazy" src="krug-4.webp?4" width="540" height="460" alt="Regeneracija traje, cijeli krug je narančast"></div><figcaption>Krug se zagrijava kako se regeneracija približava, od bijele prema narančastoj. Kad počne, cijeli je narančast.</figcaption></figure>
     <p style="margin-top:22px" class="muted">Tu su i povijest regeneracija i greške motora. Aplikacija govori hrvatski, srpski, slovenski, engleski, njemački i poljski.</p>
   </section>
 
@@ -162,7 +162,7 @@ footer b{color:var(--ink)}
     <div>
       <h2>Instalacija</h2>
       <ol>
-        <li>Pritisnite <a href="#get" style="color:var(--ink)">Preuzmite za Android</a> i otvorite preuzetu datoteku.</li>
+        <li>Pritisnite <a href="#get" style="color:var(--orange)">Preuzmite za Android</a> i otvorite preuzetu datoteku.</li>
         <li>Ako mobitel pita, dopustite pregledniku instalaciju aplikacija.</li>
         <li>Aplikacija još nije na Google Playu. Ako mobitel ponudi sigurnosnu provjeru, pustite ga da je obavi. Ako samo javi da ne poznaje programera, pritisnite <b>Više pojedinosti</b>, pa <b>Svejedno instaliraj</b>.</li>
         <li>Utaknite adapter u OBD2 priključak, obično ispod volana, i upalite auto.</li>
@@ -185,7 +185,7 @@ footer b{color:var(--ink)}
       <tr><td>Ostali stariji TDI</td><td>U ispitivanju. Isprobajte besplatno i javite nam rezultat.</td></tr>
       <tr><td>Motori s dva DPF-a</td><td>Još nisu podržani.</td></tr>
     </table></div>
-    <p>Ako Vaš motor još nije podržan, aplikacija će to odmah reći. Uz Vaše dopuštenje pošalje zapis, pa ga možemo dodati. Ovo je testna verzija: podaci se čitaju na pravim autima, a najave regeneracije još potvrđujemo u vožnji.</p>
+    <p>Ako Vaš motor još nije podržan, aplikacija će to odmah reći. Uz Vaše dopuštenje pošalje zapis, pa ga možemo dodati. Ovo je testna verzija: podaci se čitaju na pravim autima. Početak i kraj regeneracije potvrđeni su u vožnji na jednom autu (2.0 TDI, CRMB), a najavu unaprijed još potvrđujemo.</p>
   </section>
 
   <section class="two">

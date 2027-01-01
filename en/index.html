@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="DPF Regen Alarm">
 <meta property="og:description" content="For TDI engines: VW, Škoda, Audi and SEAT. Speaks before a DPF regeneration, when it starts and when it ends. Shows soot, ash and filter health. Android only, test version.">
-<meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/en/share-4.jpg">
+<meta property="og:image" content="https://dpf-regen-alarm.github.io/dpf/en/share-5.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://dpf-regen-alarm.github.io/dpf/en/">
@@ -26,17 +26,17 @@ header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px}
 header img{width:40px;height:40px;border-radius:9px}
 header b{font-weight:700;font-size:20px}
+header b span,.small a{color:var(--orange)}
 header a{margin-left:auto;color:var(--ink);font-size:16px;padding:10px 0 10px 14px}
-.small a{color:var(--ink)}
 .hero{display:grid;gap:30px;padding-top:22px;padding-bottom:52px}
 h1{font-weight:750;letter-spacing:-.025em;font-size:clamp(35px,7vw,56px);line-height:1.08;text-wrap:balance}
 .lead b{color:var(--ink)}
 .lead{color:var(--soft);font-size:19px;margin-top:18px;max-width:34em}
-.get{display:inline-block;margin-top:28px;background:var(--ink);color:#000;font-weight:700;font-size:19px;padding:17px 32px;border-radius:99px;text-decoration:none}
-.get:hover{background:#dcdcdc}
+.get{display:inline-block;margin-top:28px;background:var(--orange);color:#000;font-weight:700;font-size:19px;padding:17px 32px;border-radius:99px;text-decoration:none}
+.get:hover{background:#ff7340}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .does{margin-top:24px;list-style:none;padding-left:0;gap:12px}
-.does li{border-left:4px solid var(--c,#4a4a4a);border-radius:2px;padding-left:14px}
+.does li{border-left:4px solid var(--c,var(--orange));border-radius:2px;padding-left:14px}
 .need{margin-top:26px;max-width:34em;background:var(--card);border-radius:20px;padding:16px 20px;font-size:17px}
 .need b{color:var(--yellow)}
 .need+.get{margin-top:20px}
@@ -78,18 +78,18 @@ footer b{color:var(--ink)}
 </style>
 </head>
 <body>
-<header><div class="wrap"><img src="../ikona.png" alt="" width="40" height="40"><b>DPF Regen Alarm</b><a href="../" lang="hr" hreflang="hr">Hrvatski</a></div></header>
+<header><div class="wrap"><img src="../ikona.png" alt="" width="40" height="40"><b>DPF <span>Regen</span> Alarm</b><a href="../" lang="hr" hreflang="hr">Hrvatski</a></div></header>
 <main class="wrap">
   <div class="hero">
     <div class="film">
-      <video id="film" src="film.mp4?2" poster="film.webp?2" width="720" height="934" autoplay muted loop playsinline aria-label="Short film: the app tells you by voice that a regeneration is coming, that it has started and that it is complete, then shows soot, ash and the confirmed engines."></video>
+      <video id="film" src="film.mp4?3" poster="film.webp?2" width="720" height="934" autoplay muted loop playsinline aria-label="Short film: the app tells you by voice that a regeneration is coming, that it has started and that it is complete, then shows soot, ash and the confirmed engines."></video>
       <button type="button" id="hold" aria-label="Pause the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
     </div>
     <div>
       <h1>You will hear when the DPF regeneration starts</h1>
       <p class="lead"><b>For TDI engines: VW, Škoda, Audi and SEAT.</b> It tells you by voice to keep the engine on while the filter is being cleaned.</p>
       <ul class="does" aria-label="What the app does">
-        <li style="--c:var(--orange)"><b>Speaks up</b> when a regeneration is coming, when it starts and when it ends.</li>
+        <li><b>Speaks up</b> when a regeneration is coming, when it starts and when it ends.</li>
         <li><b>Shows the state of the filter:</b> soot, ash, distance since the last regeneration and an estimate until the next one.</li>
         <li><b>Follows the rest:</b> DPF health, the car battery and when the alternator charges it, regeneration history and engine fault codes.</li>
         <li><b>Works by itself in the background.</b> It connects when you start the car. It only reads data and changes nothing on the car.</li>
@@ -120,7 +120,7 @@ footer b{color:var(--ink)}
       <li><b>Stored engine faults,</b> even when the light is off.</li>
       <li><b>Whether the mileage matches</b> the engine computer, if the computer tells it.</li>
     </ul>
-    <div class="shots" style="margin:26px 0;max-width:560px"><figure><img loading="lazy" src="buying-1.webp" width="780" height="1600" alt="Check before buying: verdict, typed mileage and ash"><figcaption>A short verdict and what to look into.</figcaption></figure><figure><img loading="lazy" src="buying-2.webp" width="780" height="1600" alt="Check before buying: difference in mileage, faults and when they were last cleared"><figcaption>Mileage, faults and when they were last cleared. An example.</figcaption></figure></div>
+    <div class="shots" style="margin:26px 0;max-width:560px"><figure><img loading="lazy" src="buying-1.webp?4" width="780" height="1600" alt="Check before buying: verdict, typed mileage and ash"><figcaption>A short verdict and what to look into.</figcaption></figure><figure><img loading="lazy" src="buying-2.webp?4" width="780" height="1600" alt="Check before buying: difference in mileage, faults and when they were last cleared"><figcaption>Mileage, faults and when they were last cleared. An example.</figcaption></figure></div>
     <p class="small">We read the ash on DGTE, CRMB, CRLB, CUNA and DTSB engines, not yet on CAYC. The car itself calculates the ash, so it can be reset to zero after a filter change. The app cannot reliably detect a removed DPF and does not replace an inspection at a garage.</p>
   </section>
 
@@ -141,11 +141,11 @@ footer b{color:var(--ink)}
   <section>
     <h2>What you see when you look</h2>
     <div class="shots">
-      <figure><img loading="lazy" src="regeneration.webp" width="780" height="1600" alt="App screen during a regeneration, telling you to keep the engine on and how many minutes are left"><figcaption>During a regeneration: keep the engine on, and how many minutes are left.</figcaption></figure>
-      <figure><img loading="lazy" src="status.webp?3" width="780" height="1600" alt="Status screen: soot, distance to the next regeneration, last regeneration and ash"><figcaption>How much soot is in the filter and how far away the next regeneration is.</figcaption></figure>
-      <figure><img loading="lazy" src="health.webp?2" width="780" height="1600" alt="DPF health screen: rating, ash percentage and a rough range of its life"><figcaption>What condition the filter is in and how full of ash it is. Its life is only a rough estimate.</figcaption></figure>
+      <figure><img loading="lazy" src="regeneration.webp?4" width="780" height="1600" alt="App screen during a regeneration, telling you to keep the engine on and how many minutes are left"><figcaption>During a regeneration: keep the engine on, and how many minutes are left.</figcaption></figure>
+      <figure><img loading="lazy" src="status.webp?4" width="780" height="1600" alt="Status screen: soot, distance to the next regeneration, last regeneration and ash"><figcaption>How much soot is in the filter and how far away the next regeneration is.</figcaption></figure>
+      <figure><img loading="lazy" src="health.webp?4" width="780" height="1600" alt="DPF health screen: rating, ash percentage and a rough range of its life"><figcaption>What condition the filter is in and how full of ash it is. Its life is only a rough estimate.</figcaption></figure>
     </div>
-    <figure class="rings"><div><img loading="lazy" src="ring-1.webp" width="540" height="460" alt="Ring at 40 percent, white"><img loading="lazy" src="ring-2.webp" width="540" height="460" alt="Ring at 70 percent, turning yellow"><img loading="lazy" src="ring-3.webp" width="540" height="460" alt="Ring at 95 percent, orange at the end"><img loading="lazy" src="ring-4.webp" width="540" height="460" alt="Regeneration running, the whole ring is orange"></div><figcaption>The ring warms up as the next regeneration gets closer, from white to orange. Once it starts, the whole ring is orange.</figcaption></figure>
+    <figure class="rings"><div><img loading="lazy" src="ring-1.webp?4" width="540" height="460" alt="Ring at 40 percent, white"><img loading="lazy" src="ring-2.webp?4" width="540" height="460" alt="Ring at 70 percent, turning yellow"><img loading="lazy" src="ring-3.webp?4" width="540" height="460" alt="Ring at 95 percent, orange at the end"><img loading="lazy" src="ring-4.webp?4" width="540" height="460" alt="Regeneration running, the whole ring is orange"></div><figcaption>The ring warms up as the next regeneration gets closer, from white to orange. Once it starts, the whole ring is orange.</figcaption></figure>
     <p style="margin-top:22px" class="muted">There is also a regeneration history and the engine fault codes. The app speaks English, German, Polish, Croatian, Serbian and Slovenian.</p>
   </section>
 
@@ -162,7 +162,7 @@ footer b{color:var(--ink)}
     <div>
       <h2>Installation</h2>
       <ol>
-        <li>Tap <a href="#get" style="color:var(--ink)">Download for Android</a> and open the downloaded file.</li>
+        <li>Tap <a href="#get" style="color:var(--orange)">Download for Android</a> and open the downloaded file.</li>
         <li>If the phone asks, allow the browser to install apps.</li>
         <li>The app is not on Google Play yet. If the phone offers a security scan, let it run. If it only says that it does not know the developer, tap <b>More details</b>, then <b>Install anyway</b>.</li>
         <li>Plug the adapter into the OBD2 port, usually below the steering wheel, and start the car.</li>
@@ -185,7 +185,7 @@ footer b{color:var(--ink)}
       <tr><td>Other older TDIs</td><td>Being tested. Try it for free and tell us how it went.</td></tr>
       <tr><td>Engines with two DPFs</td><td>Not supported yet.</td></tr>
     </table></div>
-    <p>If your engine is not supported yet, the app says so right away. With your permission it sends a log, so that we can add it. This is a test version: data is read on real cars, and we are still confirming the regeneration announcements on the road.</p>
+    <p>If your engine is not supported yet, the app says so right away. With your permission it sends a log, so that we can add it. This is a test version: data is read on real cars. The start and the end of a regeneration are confirmed on the road on one car (2.0 TDI, CRMB), and we are still confirming the early warning.</p>
   </section>
 
   <section class="two">
