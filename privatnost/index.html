@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pravila privatnosti: DPF Regen Alarm</title>
+<meta name="description" content="Koje podatke čita aplikacija DPF Regen Alarm, što ostaje na mobitelu i što se šalje uz Vaše dopuštenje.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://dpf-regen-alarm.github.io/dpf/privatnost/">
+<link rel="alternate" hreflang="hr" href="https://dpf-regen-alarm.github.io/dpf/privatnost/">
+<link rel="alternate" hreflang="en" href="https://dpf-regen-alarm.github.io/dpf/en/privacy/">
+<link rel="icon" href="../ikona.png">
+<style>
+:root{--bg:#000;--card:#141414;--line:#2b2b2b;--ink:#fff;--soft:#a3a3a3;--orange:#ff5a1f;--yellow:#ffc83d;--green:#35d07f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;padding-top:14px;padding-bottom:14px}
+header img{width:40px;height:40px;border-radius:9px}
+header b{font-weight:700;font-size:20px}
+header b span,.small a{color:var(--orange)}
+header a{margin-left:auto;color:var(--ink);font-size:16px;padding:10px 0 10px 14px}
+.hero{display:grid;gap:30px;padding-top:22px;padding-bottom:52px}
+h1{font-weight:750;letter-spacing:-.025em;font-size:clamp(35px,7vw,56px);line-height:1.08;text-wrap:balance}
+.lead b{color:var(--ink)}
+.lead{color:var(--soft);font-size:19px;margin-top:18px;max-width:34em}
+.get{display:inline-block;margin-top:28px;background:var(--orange);color:#000;font-weight:700;font-size:19px;padding:17px 32px;border-radius:99px;text-decoration:none}
+.get:hover{background:#ff7340}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.does{margin-top:24px;list-style:none;padding-left:0;gap:12px}
+.does li{border-left:4px solid var(--c,var(--orange));border-radius:2px;padding-left:14px}
+.need{margin-top:26px;max-width:34em;background:var(--card);border-radius:20px;padding:16px 20px;font-size:17px}
+.need b{color:var(--yellow)}
+.need+.get{margin-top:20px}
+.small{color:var(--soft);font-size:15px;margin-top:12px}
+.film{position:relative;justify-self:center;width:100%;max-width:440px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:720/934;background:#000}
+.film button{position:absolute;right:0;top:0;width:48px;height:48px;border:0;border-radius:50%;background:#262626cc;color:#fff;display:grid;place-items:center;cursor:pointer}
+.film button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.film svg{width:20px;height:20px;fill:currentColor}
+.shots img{display:block;width:100%;height:auto}
+section{border-top:1px solid var(--line);padding:44px 0}
+h2{font-weight:700;letter-spacing:-.015em;font-size:29px;line-height:1.2;margin-bottom:22px}
+.says{display:grid;gap:14px}
+.says p+p{margin-top:0}
+.says p{background:var(--b,var(--card));border-radius:22px;padding:20px;font-size:19px}
+.says span{display:block;color:var(--s,var(--soft));font-size:15px;margin-bottom:4px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px;max-width:860px}
+.shots figure{display:grid;gap:12px;align-content:start}
+.shots img{border:1px solid var(--line);border-radius:26px}
+figcaption{color:var(--soft);font-size:16px}
+.rings{max-width:860px;margin-top:34px;display:grid;gap:12px}
+.rings div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,46%),1fr));gap:12px}
+.rings img{display:block;width:100%;height:auto;border-radius:20px}
+ul,ol{padding-left:1.25em;display:grid;gap:10px;max-width:44em}
+li::marker{color:var(--orange)}
+.two{display:grid;gap:36px}
+h3{font-size:18px;margin-bottom:12px}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;max-width:760px}
+td,th{text-align:left;padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:600;font-size:15px}
+p+p,.table+p{margin-top:14px}
+section p{max-width:44em}
+.muted{color:var(--soft)}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding:26px 0 44px}
+footer b{color:var(--ink)}
+.faq{display:grid;max-width:760px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;gap:16px;justify-content:space-between;align-items:center;padding:17px 0;font-weight:600;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border:solid var(--orange);border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(45deg)}
+.faq [open] summary::after{transform:translateY(3px) rotate(225deg)}
+.faq details p{color:var(--soft);padding-bottom:20px}
+@media(min-width:760px){.hero{grid-template-columns:1.15fr 1fr;gap:52px;align-items:center;padding-top:44px}.film{order:2}.says{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>section a,footer a{color:var(--orange)}section ul+p{margin-top:14px}header .wrap>a:first-child{margin:0;padding:0;display:flex;align-items:center;gap:14px;text-decoration:none}</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../"><img src="../ikona.png" alt=""><b>DPF <span>Regen</span> Alarm</b></a><a href="../en/privacy/">English</a></div></header>
+<main class="wrap">
+  <div style="padding:44px 0">
+    <h1>Pravila privatnosti</h1>
+    <p class="lead">Aplikacija ne traži prijavu, ne prikazuje oglase i ne prati Vas. Podaci ostaju na mobitelu, osim ako sami uključite slanje zapisa.</p>
+    <p class="small">Vrijedi od 2. siječnja 2027.</p>
+  </div>
+  <section>
+    <h2>Što ostaje na mobitelu</h2>
+    <p>Odabrani adapter, postavke, povijest regeneracija, greške motora i zapis očitanja. Sve se briše kad obrišete aplikaciju.</p>
+  </section>
+  <section>
+    <h2>Što se šalje ako uključite slanje zapisa</h2>
+    <ul><li>naziv auta koji ste upisali, naziv motora i oznaka njegovog računala</li><li>kilometraža, raspon brzine i očitanja DPF-a i motora s vremenom očitanja</li><li>podaci o akumulatoru i oznake grešaka</li><li>naziv i Bluetooth adresa OBD adaptera te verzija aplikacije</li></ul><p><b>Broj šasije, registracija i lokacija se ne čitaju i ne šalju.</b></p>
+  </section>
+  <section>
+    <h2>Zašto i na temelju čega</h2>
+    <p>Da možemo dodati i popraviti podržane motore. Temelj je Vaša privola. Povlačite je isključivanjem slanja zapisa u postavkama aplikacije, kad god želite.</p>
+  </section>
+  <section>
+    <h2>Gdje su podaci i koliko se čuvaju</h2>
+    <p>Zapise čita autor aplikacije, a spremljeni su kod tvrtke Netlify, koja pri slanju može vidjeti IP adresu. Aplikacija IP adresu ne sprema uz zapis. Zapise ne prodajemo i ne dajemo oglašivačima. Čuvamo ih najviše 12 mjeseci.</p>
+  </section>
+  <section>
+    <h2>Ažuriranja</h2>
+    <p>Aplikacija povremeno provjerava postoji li nova verzija preko usluge Expo. Pritom ta usluga, kao svaka internetska veza, vidi IP adresu i osnovne podatke o mobitelu i verziji aplikacije.</p>
+  </section>
+  <section>
+    <h2>Dozvole</h2>
+    <p>Bluetooth služi za vezu s adapterom, a obavijesti za poruke o regeneraciji. Na Androidu 11 i starijima mobitel traži i dozvolu za lokaciju, jer bez nje ne dopušta traženje Bluetooth uređaja. Lokaciju ne koristimo.</p>
+  </section>
+  <section>
+    <h2>Vaša prava i kontakt</h2>
+    <p>Možete tražiti uvid u svoje podatke, ispravak ili brisanje. Pišite na <a href="mailto:dpfregenalarm@gmail.com">dpfregenalarm@gmail.com</a> i navedite naziv auta koji ste upisali i otprilike kad ste slali zapise, da ih možemo naći. Ako niste zadovoljni odgovorom, možete se obratiti Agenciji za zaštitu osobnih podataka.</p>
+  </section>
+</main>
+<footer><div class="wrap"><p><b>Created by Vedran</b></p></div></footer>
+</body>
+</html>
