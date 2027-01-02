@@ -13,9 +13,11 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://dpf-regen-alarm.github.io/dpf/en/">
+<link rel="canonical" href="https://dpf-regen-alarm.github.io/dpf/en/">
 <link rel="alternate" hreflang="hr" href="https://dpf-regen-alarm.github.io/dpf/">
 <link rel="alternate" hreflang="en" href="https://dpf-regen-alarm.github.io/dpf/en/">
 <link rel="icon" href="../ikona.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "DPF Regen Alarm", "operatingSystem": "Android 8+", "applicationCategory": "UtilitiesApplication", "description": "Android app for TDI engines (VW, Škoda, Audi, SEAT) that tells you by voice when a DPF regeneration is coming up, when it starts and when it ends.", "url": "https://dpf-regen-alarm.github.io/dpf/en/", "image": "https://dpf-regen-alarm.github.io/dpf/ikona.png", "author": {"@type": "Person", "name": "Vedran"}, "availableLanguage": ["hr", "en", "de", "sl", "sr", "pl"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "How can I tell that my car is running a DPF regeneration?", "acceptedAnswer": {"@type": "Answer", "text": "Most cars do not tell you. Signs can be a higher idle speed, about 1000 rpm instead of about 800, higher fuel use, Start-Stop not switching the engine off, a burning smell, and a fan that keeps running after you park. None of them is certain. DPF Regen Alarm reads it from the engine computer and tells you by voice when a regeneration starts and when it ends."}}, {"@type": "Question", "name": "Can I switch the engine off during a regeneration?", "acceptedAnswer": {"@type": "Answer", "text": "You can, but it is better to let it finish if possible. One interrupted regeneration is usually not a problem, because the car tries again later. If it keeps happening, soot builds up, fuel can end up in the oil and the filter can clog."}}, {"@type": "Question", "name": "How long does a DPF regeneration take and how often does it happen?", "acceptedAnswer": {"@type": "Answer", "text": "It usually takes 10 to 20 minutes of driving. How often depends on the engine and on how you drive, mostly every few hundred kilometres. On short city trips it comes more often than on the open road."}}, {"@type": "Question", "name": "Which app announces a DPF regeneration by voice on VW, Škoda, Audi and SEAT diesels?", "acceptedAnswer": {"@type": "Answer", "text": "DPF Regen Alarm. It runs in the background on Android with a Bluetooth OBD2 adapter and tells you by voice before a regeneration, when it starts and when it ends. You do not have to look at the phone. It speaks English, German, Polish, Croatian, Serbian and Slovenian."}}, {"@type": "Question", "name": "How is it different from other DPF apps?", "acceptedAnswer": {"@type": "Answer", "text": "It is made to be heard, not watched. You choose the adapter once and it then connects by itself. It recognises the engine by itself, so you do not have to find it in a list. It also has a DPF check for buying a used car."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "The app is free during the test. You only need an OBD2 adapter (ELM327) with Bluetooth, for example the Vgate iCar Pro BLE 4.0."}}, {"@type": "Question", "name": "Can the app start a regeneration or clear fault codes?", "acceptedAnswer": {"@type": "Answer", "text": "No. It only reads data and changes nothing in the car. If the DPF or engine light is on, follow the manufacturer’s instructions or visit a garage."}}, {"@type": "Question", "name": "Is there an iPhone version?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. For now it works on Android 8 and newer."}}]}]}</script>
 <style>
 :root{--bg:#000;--card:#141414;--line:#2b2b2b;--ink:#fff;--soft:#a3a3a3;--orange:#ff5a1f;--yellow:#ffc83d;--green:#35d07f}
 *{box-sizing:border-box;margin:0}
@@ -73,6 +75,13 @@ section p{max-width:44em}
 .muted{color:var(--soft)}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding:26px 0 44px}
 footer b{color:var(--ink)}
+.faq{display:grid;max-width:760px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;gap:16px;justify-content:space-between;align-items:center;padding:17px 0;font-weight:600;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border:solid var(--orange);border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(45deg)}
+.faq [open] summary::after{transform:translateY(3px) rotate(225deg)}
+.faq details p{color:var(--soft);padding-bottom:20px}
 @media(min-width:760px){.hero{grid-template-columns:1.15fr 1fr;gap:52px;align-items:center;padding-top:44px}.film{order:2}.says{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -186,6 +195,20 @@ footer b{color:var(--ink)}
       <tr><td>Engines with two DPFs</td><td>Not supported yet.</td></tr>
     </table></div>
     <p>If your engine is not supported yet, the app says so right away. With your permission it sends a log, so that we can add it. This is a test version: data is read on real cars. The start and the end of a regeneration are confirmed on the road on one car (2.0 TDI, CRMB), and we are still confirming the early warning.</p>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>How can I tell that my car is running a DPF regeneration?</summary><p>Most cars do not tell you. Signs can be a higher idle speed, about 1000 rpm instead of about 800, higher fuel use, Start-Stop not switching the engine off, a burning smell, and a fan that keeps running after you park. None of them is certain. DPF Regen Alarm reads it from the engine computer and tells you by voice when a regeneration starts and when it ends.</p></details>
+      <details><summary>Can I switch the engine off during a regeneration?</summary><p>You can, but it is better to let it finish if possible. One interrupted regeneration is usually not a problem, because the car tries again later. If it keeps happening, soot builds up, fuel can end up in the oil and the filter can clog.</p></details>
+      <details><summary>How long does a DPF regeneration take and how often does it happen?</summary><p>It usually takes 10 to 20 minutes of driving. How often depends on the engine and on how you drive, mostly every few hundred kilometres. On short city trips it comes more often than on the open road.</p></details>
+      <details><summary>Which app announces a DPF regeneration by voice on VW, Škoda, Audi and SEAT diesels?</summary><p>DPF Regen Alarm. It runs in the background on Android with a Bluetooth OBD2 adapter and tells you by voice before a regeneration, when it starts and when it ends. You do not have to look at the phone. It speaks English, German, Polish, Croatian, Serbian and Slovenian.</p></details>
+      <details><summary>How is it different from other DPF apps?</summary><p>It is made to be heard, not watched. You choose the adapter once and it then connects by itself. It recognises the engine by itself, so you do not have to find it in a list. It also has a DPF check for buying a used car.</p></details>
+      <details><summary>How much does it cost?</summary><p>The app is free during the test. You only need an OBD2 adapter (ELM327) with Bluetooth, for example the Vgate iCar Pro BLE 4.0.</p></details>
+      <details><summary>Can the app start a regeneration or clear fault codes?</summary><p>No. It only reads data and changes nothing in the car. If the DPF or engine light is on, follow the manufacturer’s instructions or visit a garage.</p></details>
+      <details><summary>Is there an iPhone version?</summary><p>Not yet. For now it works on Android 8 and newer.</p></details>
+    </div>
   </section>
 
   <section class="two">

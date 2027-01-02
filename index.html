@@ -13,9 +13,11 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://dpf-regen-alarm.github.io/dpf/">
+<link rel="canonical" href="https://dpf-regen-alarm.github.io/dpf/">
 <link rel="alternate" hreflang="hr" href="https://dpf-regen-alarm.github.io/dpf/">
 <link rel="alternate" hreflang="en" href="https://dpf-regen-alarm.github.io/dpf/en/">
 <link rel="icon" href="ikona.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "DPF Regen Alarm", "operatingSystem": "Android 8+", "applicationCategory": "UtilitiesApplication", "description": "Android aplikacija koja na TDI motorima (VW, Škoda, Audi, Seat) glasom javi kad se regeneracija DPF-a približava, kad počne i kad završi.", "url": "https://dpf-regen-alarm.github.io/dpf/", "image": "https://dpf-regen-alarm.github.io/dpf/ikona.png", "author": {"@type": "Person", "name": "Vedran"}, "availableLanguage": ["hr", "en", "de", "sl", "sr", "pl"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "FAQPage", "inLanguage": "hr", "mainEntity": [{"@type": "Question", "name": "Kako znati da auto upravo radi regeneraciju DPF-a?", "acceptedAnswer": {"@type": "Answer", "text": "Većina auta to ne javlja. Znakovi mogu biti viši okretaji u leru, oko 1000 umjesto oko 800, veća trenutna potrošnja, Start-Stop koji ne gasi motor, miris paljevine i ventilator koji radi nakon gašenja. Nijedan nije siguran. DPF Regen Alarm to čita iz računala motora i kaže glasom kad regeneracija počne i kad završi."}}, {"@type": "Question", "name": "Smijem li ugasiti auto dok traje regeneracija?", "acceptedAnswer": {"@type": "Answer", "text": "Smijete, ali bolje je pričekati da završi ako možete. Jednom prekinuta regeneracija obično nije problem, jer auto poslije pokuša ponovno. Ako se to često ponavlja, čađa se nakuplja, gorivo može završiti u ulju, a filtar se može začepiti."}}, {"@type": "Question", "name": "Koliko traje regeneracija DPF-a i koliko je česta?", "acceptedAnswer": {"@type": "Answer", "text": "Obično traje od 10 do 20 minuta vožnje. Koliko je česta ovisi o motoru i načinu vožnje, najčešće svakih nekoliko stotina kilometara. Na kratkim gradskim vožnjama dolazi češće nego na otvorenoj cesti."}}, {"@type": "Question", "name": "Koja aplikacija glasom javlja regeneraciju DPF-a na VW, Škoda, Audi i Seat dizelima?", "acceptedAnswer": {"@type": "Answer", "text": "DPF Regen Alarm. Radi u pozadini na Androidu uz OBD2 adapter s Bluetoothom i glasom javi prije regeneracije, kad počne i kad završi. Ne morate gledati u mobitel. Govori hrvatski, srpski, slovenski, engleski, njemački i poljski."}}, {"@type": "Question", "name": "Po čemu je drugačija od drugih aplikacija za DPF?", "acceptedAnswer": {"@type": "Answer", "text": "Napravljena je da je slušate, a ne gledate. Adapter odaberete jednom i poslije se spaja sama. Motor prepozna sama, pa ga ne morate tražiti na popisu. Ima i pregled DPF-a prije kupnje rabljenog auta."}}, {"@type": "Question", "name": "Koliko stoji?", "acceptedAnswer": {"@type": "Answer", "text": "Dok traje testiranje, aplikacija je besplatna. Treba Vam još samo OBD2 adapter (ELM327) s Bluetoothom, na primjer Vgate iCar Pro BLE 4.0."}}, {"@type": "Question", "name": "Može li aplikacija pokrenuti regeneraciju ili obrisati greške?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Samo čita podatke i ništa ne mijenja u autu. Ako svijetli lampica DPF-a ili motora, slijedite upute proizvođača ili otiđite na servis."}}, {"@type": "Question", "name": "Postoji li za iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Još ne. Zasad radi na Androidu 8 i novijima."}}]}]}</script>
 <style>
 :root{--bg:#000;--card:#141414;--line:#2b2b2b;--ink:#fff;--soft:#a3a3a3;--orange:#ff5a1f;--yellow:#ffc83d;--green:#35d07f}
 *{box-sizing:border-box;margin:0}
@@ -73,6 +75,13 @@ section p{max-width:44em}
 .muted{color:var(--soft)}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding:26px 0 44px}
 footer b{color:var(--ink)}
+.faq{display:grid;max-width:760px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;gap:16px;justify-content:space-between;align-items:center;padding:17px 0;font-weight:600;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border:solid var(--orange);border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(45deg)}
+.faq [open] summary::after{transform:translateY(3px) rotate(225deg)}
+.faq details p{color:var(--soft);padding-bottom:20px}
 @media(min-width:760px){.hero{grid-template-columns:1.15fr 1fr;gap:52px;align-items:center;padding-top:44px}.film{order:2}.says{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -186,6 +195,20 @@ footer b{color:var(--ink)}
       <tr><td>Motori s dva DPF-a</td><td>Još nisu podržani.</td></tr>
     </table></div>
     <p>Ako Vaš motor još nije podržan, aplikacija će to odmah reći. Uz Vaše dopuštenje pošalje zapis, pa ga možemo dodati. Ovo je testna verzija: podaci se čitaju na pravim autima. Početak i kraj regeneracije potvrđeni su u vožnji na jednom autu (2.0 TDI, CRMB), a najavu unaprijed još potvrđujemo.</p>
+  </section>
+
+  <section id="faq">
+    <h2>Česta pitanja</h2>
+    <div class="faq">
+      <details><summary>Kako znati da auto upravo radi regeneraciju DPF-a?</summary><p>Većina auta to ne javlja. Znakovi mogu biti viši okretaji u leru, oko 1000 umjesto oko 800, veća trenutna potrošnja, Start-Stop koji ne gasi motor, miris paljevine i ventilator koji radi nakon gašenja. Nijedan nije siguran. DPF Regen Alarm to čita iz računala motora i kaže glasom kad regeneracija počne i kad završi.</p></details>
+      <details><summary>Smijem li ugasiti auto dok traje regeneracija?</summary><p>Smijete, ali bolje je pričekati da završi ako možete. Jednom prekinuta regeneracija obično nije problem, jer auto poslije pokuša ponovno. Ako se to često ponavlja, čađa se nakuplja, gorivo može završiti u ulju, a filtar se može začepiti.</p></details>
+      <details><summary>Koliko traje regeneracija DPF-a i koliko je česta?</summary><p>Obično traje od 10 do 20 minuta vožnje. Koliko je česta ovisi o motoru i načinu vožnje, najčešće svakih nekoliko stotina kilometara. Na kratkim gradskim vožnjama dolazi češće nego na otvorenoj cesti.</p></details>
+      <details><summary>Koja aplikacija glasom javlja regeneraciju DPF-a na VW, Škoda, Audi i Seat dizelima?</summary><p>DPF Regen Alarm. Radi u pozadini na Androidu uz OBD2 adapter s Bluetoothom i glasom javi prije regeneracije, kad počne i kad završi. Ne morate gledati u mobitel. Govori hrvatski, srpski, slovenski, engleski, njemački i poljski.</p></details>
+      <details><summary>Po čemu je drugačija od drugih aplikacija za DPF?</summary><p>Napravljena je da je slušate, a ne gledate. Adapter odaberete jednom i poslije se spaja sama. Motor prepozna sama, pa ga ne morate tražiti na popisu. Ima i pregled DPF-a prije kupnje rabljenog auta.</p></details>
+      <details><summary>Koliko stoji?</summary><p>Dok traje testiranje, aplikacija je besplatna. Treba Vam još samo OBD2 adapter (ELM327) s Bluetoothom, na primjer Vgate iCar Pro BLE 4.0.</p></details>
+      <details><summary>Može li aplikacija pokrenuti regeneraciju ili obrisati greške?</summary><p>Ne. Samo čita podatke i ništa ne mijenja u autu. Ako svijetli lampica DPF-a ili motora, slijedite upute proizvođača ili otiđite na servis.</p></details>
+      <details><summary>Postoji li za iPhone?</summary><p>Još ne. Zasad radi na Androidu 8 i novijima.</p></details>
+    </div>
   </section>
 
   <section class="two">
